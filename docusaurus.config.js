@@ -8,8 +8,8 @@ const ICON_COLOUR = 'img/Appia-logo_icon-color.svg';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Appia Foundation: Governance and Membership',
-  tagline: 'How Appia is governed, what your organisation agrees to, and how to join',
+  title: 'Appia: Governance and Membership',
+  tagline: 'How Appia is governed, what members sign, and how to get started',
   favicon: ICON_COLOUR,
 
   // GitHub Pages: https://appia-foundation.github.io/membership_and_governance/
@@ -20,9 +20,10 @@ const config = {
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
-  markdown: { hooks: { onBrokenMarkdownLinks: 'throw' } },
+  onBrokenAnchors: 'throw',
+  markdown: {hooks: {onBrokenMarkdownLinks: 'throw'}},
 
-  i18n: { defaultLocale: 'en', locales: ['en'] },
+  i18n: {defaultLocale: 'en', locales: ['en']},
 
   presets: [
     [
@@ -33,23 +34,37 @@ const config = {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.js',
           editUrl: `${REPO}/edit/main/`,
+          showLastUpdateTime: false,
         },
         blog: false,
-        theme: { customCss: './src/css/custom.css' },
+        theme: {
+          customCss: [
+            require.resolve('@fontsource/ibm-plex-sans/400.css'),
+            require.resolve('@fontsource/ibm-plex-sans/500.css'),
+            require.resolve('@fontsource/ibm-plex-sans/600.css'),
+            require.resolve('@fontsource/ibm-plex-sans/700.css'),
+            require.resolve('@fontsource/ibm-plex-mono/400.css'),
+            './src/css/custom.css',
+          ],
+        },
       }),
     ],
   ],
 
-  themes: [
+  plugins: [
     [
-      require.resolve('@easyops-cn/docusaurus-search-local'),
+      '@docusaurus/plugin-client-redirects',
       {
-        hashed: true,
-        language: ['en'],
-        indexBlog: false,
-        docsRouteBasePath: '/docs',
-        highlightSearchTermsOnTargetPage: true,
-        explicitSearchResultPath: true,
+        // Pages from the first version of this site keep working at their old addresses,
+        // so links already sent in emails still land on the right page.
+        redirects: [
+          {from: '/docs/governance', to: '/docs/governance/overview'},
+          {from: '/docs/what-you-agree-to', to: '/docs/membership-agreement'},
+          {from: '/docs/how-joining-works', to: '/docs/onboarding/joining'},
+          {from: '/docs/onboarding', to: '/docs/onboarding/after-joining'},
+          {from: '/docs/membership-benefits', to: '/docs/onboarding/membership-levels'},
+          {from: '/docs/faq', to: '/docs/reference/faq'},
+        ],
       },
     ],
   ],
@@ -58,51 +73,58 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: ICON_COLOUR,
-      colorMode: { defaultMode: 'dark', respectPrefersColorScheme: true },
+      colorMode: {defaultMode: 'light', respectPrefersColorScheme: true},
+      docs: {sidebar: {hideable: true, autoCollapseCategories: true}},
+      tableOfContents: {minHeadingLevel: 2, maxHeadingLevel: 3},
       navbar: {
+        logo: {alt: 'Appia Governance and Membership home', src: LOGO_WHITE},
         title: 'Governance and Membership',
-        logo: { alt: 'Governance and Membership home', src: LOGO_WHITE, href: '/' },
         items: [
-          { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
-          { to: '/docs/faq', label: 'FAQ', position: 'left' },
-          { type: 'search', position: 'right' },
-          { href: SITE, label: 'Appia Foundation', position: 'right', target: '_blank', rel: 'noopener noreferrer' },
-          { href: REPO, position: 'right', className: 'header-github-link', 'aria-label': 'GitHub repository' },
-          { href: JOIN, label: 'Become a Member', position: 'right', className: 'navbar-cta', target: '_blank', rel: 'noopener noreferrer' },
+          {to: '/docs/onboarding/membership-levels', label: 'Before you join', position: 'left', activeBaseRegex: '/docs/(onboarding/membership-levels|membership-agreement/?$|membership-agreement/intellectual-property)'},
+          {to: '/docs/onboarding/joining', label: 'Joining', position: 'left', activeBaseRegex: '/docs/(onboarding/joining|membership-agreement/(what-you-sign|membership-agreement-form|project-charter|working-group-charters|sponsorship-agreement|appendix-c))'},
+          {to: '/docs/onboarding/after-joining', label: 'Onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/(after-joining|technical-orientation)'},
+          {to: '/docs/governance/overview', label: 'Governance', position: 'left', activeBaseRegex: '/docs/governance/'},
+          {to: '/docs/reference/faq', label: 'FAQ', position: 'left'},
+          {href: JOIN, label: 'Become a Member', position: 'right', className: 'navbar-cta'},
+          {href: 'https://github.com/appia-foundation', position: 'right', className: 'header-github-link', 'aria-label': 'Appia on GitHub'},
         ],
       },
       footer: {
         style: 'dark',
-        logo: { alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, width: 180, target: '_blank' },
+        logo: {alt: 'Appia Foundation', src: LOGO_WHITE, href: SITE, width: 160},
         links: [
-          {
-            title: 'Joining',
-            items: [
-              { label: 'How joining works', to: '/docs/how-joining-works' },
-              { label: 'Onboarding', to: '/docs/onboarding' },
-              { label: 'Membership benefits', to: '/docs/membership-benefits' },
-              { label: 'Apply online', href: JOIN },
-            ],
-          },
           {
             title: 'Governance',
             items: [
-              { label: 'How Appia is governed', to: '/docs/governance' },
-              { label: 'What your organisation agrees to', to: '/docs/what-you-agree-to' },
-              { label: 'FAQ', to: '/docs/faq' },
+              {label: 'Governance overview', to: '/docs/governance/overview'},
+              {label: 'Steering Committee', to: '/docs/governance/overview#steering-committee'},
+              {label: 'Working Groups', to: '/docs/governance/working-groups'},
+              {label: 'Decision making', to: '/docs/governance/decision-making'},
             ],
           },
           {
-            title: 'Community',
+            title: 'Membership',
             items: [
-              { label: 'appiafoundation.org', href: SITE },
-              { label: 'LinkedIn', href: 'https://www.linkedin.com/company/appia-foundation/' },
-              { label: 'X', href: 'https://x.com/appiafoundation' },
-              { label: 'GitHub', href: 'https://github.com/appia-foundation' },
+              {label: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
+              {label: 'The Membership Agreement', to: '/docs/membership-agreement'},
+              {label: 'How joining and signing work', to: '/docs/onboarding/joining'},
+              {label: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
+              {label: 'After you join', to: '/docs/onboarding/after-joining'},
+              {label: 'FAQ', to: '/docs/reference/faq'},
+            ],
+          },
+          {
+            title: 'Appia',
+            items: [
+              {label: 'appiafoundation.org', href: SITE},
+              {label: 'Governance and Process guidelines', href: 'https://appia-foundation.github.io/governance_and_process_guidelines/'},
+              {label: 'GitHub', href: 'https://github.com/appia-foundation'},
+              {label: 'LinkedIn', href: 'https://www.linkedin.com/company/appia-foundation/'},
+              {label: 'JDF policies', href: 'https://jointdevelopment.org/policies/'},
             ],
           },
         ],
-        copyright: `Joint Development Foundation Projects, LLC, APPIA Series. This page summarises the Appia Membership Agreement Package for ease of reading. It is not legal advice. The Membership Agreement Package and any executed agreement take precedence.`,
+        copyright: `Joint Development Foundation Projects, LLC, APPIA Series. This guidance explains the Appia Membership Agreement Package; it is not legal advice and the executed agreement governs.`,
       },
       prism: {},
     }),
