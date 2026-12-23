@@ -1,113 +1,182 @@
-import React from 'react';
+import React, {useEffect, useState} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import useBaseUrl from '@docusaurus/useBaseUrl';
 
+import JoiningFlow from '@site/src/components/JoiningFlow';
+import JoinLinks from '@site/src/components/JoinLinks';
+import {LINKS} from '@site/src/components/JoiningFlow/steps';
+
+import {progressHue} from '@site/src/components/Visual';
 import styles from './index.module.css';
 
-const JOIN = 'https://join.appiafoundation.org/';
-const REGISTER = 'https://docs.google.com/forms/d/1C72_DKitZ-p126ewgB1XqeCu57ugvtNI_76dhxYiPwM/viewform';
-const PDF = '/files/Appia-Membership-Agreement-Package-JDF-v6.0-2026-04-02.pdf';
+const ABOUT = [
+  {label: 'What it is', text: 'One place that explains how Appia is governed and what a member organisation signs, in plain language, with clause references.'},
+  {label: 'Who it is for', text: 'Prospective and current members: technical leads, legal and IP reviewers, programme managers and authorised signatories.'},
+  {label: 'How to use it', text: 'Follow the three stages: before you join, joining, onboarding. Every summary links to the clause it explains.'},
+  {label: 'What governs', text: 'The Appia Membership Agreement Package (JDF v6.0, APPIA 1.0, 2 April 2026). This guide explains it and does not replace it.'},
+  {
+    label: 'Leadership',
+    text: (
+      <>
+        The <Link to="/docs/governance/overview#chair">Appia Chair</Link> leads the Steering Committee and countersigns for the Project.
+      </>
+    ),
+  },
+];
 
+// The three stages of the member journey, coloured red → amber → green like every process on the site.
 const JOURNEY = [
-  {
-    step: '1',
-    when: 'Before joining',
-    title: 'Understand the agreement',
-    accent: 'amber',
-    text: 'Every member signs the same Membership Agreement Package. Share it with your legal team and choose your membership level. The agreement is non-negotiable: redlines are not accepted.',
-    primary: { label: 'What your organisation agrees to', to: '/docs/what-you-agree-to' },
-    secondary: { label: 'Download the package (PDF)', file: PDF },
-  },
-  {
-    step: '2',
-    when: 'Ready to join',
-    title: 'Start your journey',
-    accent: 'teal',
-    text: 'Submit your intent to join through the online application. Your authorised signatory then receives the agreement by DocuSign, and the Appia Chair countersigns.',
-    primary: { label: 'Apply online', href: JOIN },
-    secondary: { label: 'How joining works', to: '/docs/how-joining-works' },
-  },
-  {
-    step: '3',
-    when: 'Once the agreement is signed',
-    title: 'Onboard your people',
-    accent: 'navy',
-    text: 'Each person registers to get access to the private GitHub repositories, Google Drive, Slack, meeting series and mailing lists. Register with your work email on an approved member domain.',
-    primary: { label: 'Onboarding', to: '/docs/onboarding' },
-    secondary: { label: 'Registration form', href: REGISTER },
-  },
+  {n: 1, hue: 32, stage: 'Before you join', title: 'Understand the agreement', text: 'Levels, the agreement and IP. Signed as is: no redlines', to: '/docs/membership-agreement'},
+  {n: 2, hue: 172, stage: 'Joining', title: 'Start your journey: apply and sign', text: 'Apply online, then DocuSign', to: LINKS.startJourney},
+  {n: 3, hue: 214, stage: 'Onboarding', title: 'Onboard into Appia', text: 'Registration on an approved member domain', to: '/docs/onboarding/after-joining'},
+];
+
+// "Where are you?" — situations grouped by stage.
+const STAGE_SITUATIONS = [
+  {n: 1, hue: 32, stage: 'Before you join', items: [
+    {icon: '⭐', title: 'We are comparing levels', cta: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
+    {icon: '⚖️', title: 'Our legal team is reviewing the agreement', cta: 'The Membership Agreement', to: '/docs/membership-agreement'},
+    {icon: '©️', title: 'We plan to contribute specification text', cta: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
+  ]},
+  {n: 2, hue: 172, stage: 'Joining', items: [
+    {icon: '📝', title: 'We are ready to apply', cta: 'How joining and signing work', to: '/docs/onboarding/joining'},
+    {icon: '✍️', title: 'We are ready to sign', cta: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
+    {icon: '🔎', title: 'We need a clause explained', cta: 'The agreement in detail', to: '/docs/membership-agreement/membership-agreement-form'},
+  ]},
+  {n: 3, hue: 214, stage: 'Onboarding', items: [
+    {icon: '🚀', title: 'We have just joined', cta: 'Get your people set up', to: '/docs/onboarding/after-joining'},
+    {icon: '🧑‍💻', title: 'Our experts are getting started', cta: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
+    {icon: '🔁', title: 'We want to change level or leave', cta: 'Change of level and withdrawal', to: '/docs/membership-agreement/project-charter#pc-11'},
+  ]},
 ];
 
 const SECTIONS = [
-  { title: 'How Appia is governed', description: 'The Steering Committee, membership levels, Working Groups and the IP framework.', to: '/docs/governance' },
-  { title: 'What your organisation agrees to', description: 'The package in plain English, for legal teams and signatories.', to: '/docs/what-you-agree-to' },
-  { title: 'How joining works', description: 'From application to countersignature, and who does what.', to: '/docs/how-joining-works' },
-  { title: 'Onboarding', description: 'Registering your people, approved domains and choosing your groups.', to: '/docs/onboarding' },
-  { title: 'Membership benefits', description: 'What each membership level gives you, and the fees.', to: '/docs/membership-benefits' },
-  { title: 'FAQ', description: 'Short answers to the questions organisations ask most.', to: '/docs/faq' },
+  {kicker: 'Governance', title: 'How Appia is organised', description: 'The Steering Committee, the Chair, Working Groups and committees.', to: '/docs/governance/overview'},
+  {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Final Deliverable.', to: '/docs/governance/decision-making'},
+  {kicker: 'Reference', title: 'FAQ', description: 'Short answers before you join, while you join and after you join.', to: '/docs/reference/faq'},
+  {kicker: 'Reference', title: 'Glossary', description: 'Defined terms from the agreement.', to: '/docs/reference/glossary'},
 ];
-
-function ActionLink({item, className}) {
-  const fileUrl = useBaseUrl(item.file || '/');
-  if (item.file) {
-    return <a className={className} href={fileUrl} target="_blank" rel="noopener noreferrer">{item.label} →</a>;
-  }
-  return item.href ? (
-    <a className={className} href={item.href} target="_blank" rel="noopener noreferrer">{item.label} →</a>
-  ) : (
-    <Link className={className} to={item.to}>{item.label} →</Link>
-  );
-}
 
 function Hero() {
   return (
-    <header className={clsx('hero', styles.heroBanner)}>
+    <header className={styles.hero}>
+      <div className={styles.heroGlow} aria-hidden="true" />
       <div className="container">
-        <p className={styles.eyebrow}>Appia Foundation</p>
-        <Heading as="h1" className="hero__title">Governance and Membership</Heading>
-        <p className="hero__subtitle">
-          Everything your organisation needs to join Appia, in three steps: understand the agreement,
-          apply, then onboard your people.
+        <p className={styles.eyebrow}>Appia · Joint Development Foundation Projects, LLC, APPIA Series</p>
+        <Heading as="h1" className={styles.title}>
+          Governance and Membership
+        </Heading>
+        <p className={styles.subtitle}>
+          How Appia is governed, what your organisation agrees to when it joins, and how your
+          people get started. Written for technical, legal and programme teams.
         </p>
+        <div className={styles.journey}>
+          {JOURNEY.map((j) => (
+            <Link key={j.n} to={j.to} className={styles.journeyCard} style={{'--h': j.hue}}>
+              <span className={styles.journeyNum}>{j.n}</span>
+              <span className={styles.journeyStage}>{j.stage}</span>
+              <span className={styles.journeyTitle}>{j.title} →</span>
+              <span className={styles.journeyText}>{j.text}</span>
+            </Link>
+          ))}
+        </div>
+        <a className={styles.textButton} href="#how-joining-works">
+          How joining and signing work ↓
+        </a>
       </div>
     </header>
   );
 }
 
-function Journey() {
+function About() {
   return (
-    <section className={styles.journey}>
+    <section id="about" className={styles.about}>
       <div className="container">
-        <Heading as="h2">Your journey to membership</Heading>
-        <div className={styles.journeyGrid}>
-          {JOURNEY.map((s) => (
-            <div key={s.step} className={clsx(styles.stepCard, styles[s.accent])}>
-              <div className={styles.stepHead}>
-                <span className={styles.stepNum}>{s.step}</span>
-                <span className={styles.when}>{s.when}</span>
-              </div>
-              <Heading as="h3">{s.title}</Heading>
-              <p>{s.text}</p>
-              <div className={styles.actions}>
-                <ActionLink item={s.primary} className={clsx('button button--primary', styles.primaryBtn)} />
-                <ActionLink item={s.secondary} className={styles.secondaryLink} />
-              </div>
+        <div className={styles.aboutGrid}>
+          {ABOUT.map((item) => (
+            <div key={item.label} className={styles.aboutItem}>
+              <span className={styles.aboutLabel}>{item.label}</span>
+              <p>{item.text}</p>
             </div>
           ))}
         </div>
-        <div className={styles.notices}>
-          <div className={styles.notice}>
-            <strong>The agreement is non-negotiable.</strong> Every member signs the same documents, so
-            redlines are not accepted. Your legal team can review it in full before you apply.
+      </div>
+    </section>
+  );
+}
+
+function SignedAsIs() {
+  return (
+    <section className={styles.ruleWrap}>
+      <div className="container">
+        <div className={styles.rule}>
+          <div className={styles.ruleIcon} aria-hidden="true">§</div>
+          <div>
+            <p className={styles.ruleTitle}>One agreement, signed as is, by every member</p>
+            <p className={styles.ruleText}>
+              The Appia Membership Agreement Package is the same for every organisation. It is executed
+              without amendment: redlines are not accepted. Questions are always welcome.
+            </p>
           </div>
-          <div className={styles.notice}>
-            <strong>Use an approved member domain.</strong> Access is limited to people at member
-            organisations. Register with an email address on your organisation's approved domain, or the
-            request cannot be approved.
-          </div>
+          <Link className={styles.ruleLink} to="/docs/membership-agreement#signed-as-is">
+            Why →
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Ready() {
+  return (
+    <section id="ready" className={styles.situations}>
+      <div className="container">
+        <Heading as="h2">Ready to join?</Heading>
+        <p className={styles.lede}>Review the agreement with your legal team, compare the levels, then apply online.</p>
+        <JoinLinks />
+      </div>
+    </section>
+  );
+}
+
+function Leadership() {
+  return (
+    <section id="leadership" className={styles.sections}>
+      <div className="container">
+        <Heading as="h2">Appia leadership</Heading>
+        <p className={styles.lede}>
+          The Chair leads the Steering Committee and countersigns Membership Agreements for the Project. Each Working
+          Group has its own Chair. The roles, and how they work together, are set out in the{' '}
+          <a href="https://appia-foundation.github.io/governance_and_process_guidelines/docs/roles" target="_blank" rel="noopener noreferrer">
+            Governance and Process guidelines
+          </a>.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function Situations() {
+  return (
+    <section id="where-are-you" className={styles.situations}>
+      <div className="container">
+        <Heading as="h2">Where are you?</Heading>
+        <p className={styles.lede}>Pick the situation you are in. Each page says what applies, what to do and where the detail is.</p>
+        <div className={styles.stageGrid}>
+          {STAGE_SITUATIONS.map((st) => (
+            <div key={st.n} className={styles.stageCol} style={{'--h': st.hue}}>
+              <p className={styles.stageHead}><span className={styles.stageNum}>{st.n}</span>{st.stage}</p>
+              {st.items.map((item) => (
+                <Link key={item.title} className={styles.stageCard} to={item.to}>
+                  <span className={styles.icon} aria-hidden="true">{item.icon}</span>
+                  <span className={styles.stageCardTitle}>{item.title}</span>
+                  <span className={styles.cta}>{item.cta} →</span>
+                </Link>
+              ))}
+            </div>
+          ))}
         </div>
       </div>
     </section>
@@ -116,12 +185,13 @@ function Journey() {
 
 function Sections() {
   return (
-    <section className={styles.sections}>
+    <section id="explore" className={styles.sections}>
       <div className="container">
-        <Heading as="h2">Read more</Heading>
+        <Heading as="h2">Governance and reference</Heading>
         <div className={styles.sectionGrid}>
           {SECTIONS.map((item) => (
             <Link key={item.to} className={styles.sectionCard} to={item.to}>
+              <span className={styles.kicker}>{item.kicker}</span>
               <Heading as="h3">{item.title}</Heading>
               <p>{item.description}</p>
             </Link>
@@ -132,15 +202,75 @@ function Sections() {
   );
 }
 
+// "On this page" menu for the cover page. Highlights the section being read.
+const PAGE_NAV = [
+  {id: 'about', label: 'About this guide'},
+  {id: 'how-joining-works', label: 'How joining works'},
+  {id: 'ready', label: 'Ready to join?'},
+  {id: 'where-are-you', label: 'Where are you?'},
+  {id: 'explore', label: 'Governance and reference'},
+  {id: 'leadership', label: 'Appia leadership'},
+];
+
+function PageNav() {
+  const [active, setActive] = useState(PAGE_NAV[0].id);
+  useEffect(() => {
+    const els = PAGE_NAV.map((n) => document.getElementById(n.id)).filter(Boolean);
+    const io = new IntersectionObserver(
+      (entries) => {
+        const seen = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (seen.length) setActive(seen[0].target.id);
+      },
+      {rootMargin: '-90px 0px -55% 0px', threshold: 0},
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
+  // On small screens the menu is a horizontal chip bar: keep the active chip visible.
+  useEffect(() => {
+    if (window.innerWidth > 996) return;
+    const el = document.querySelector(`nav[aria-label="On this page"] a[href="#${active}"]`);
+    const bar = el && el.closest('ol');
+    if (bar) bar.scrollTo({left: el.offsetLeft - 16, behavior: 'smooth'});
+  }, [active]);
+  return (
+    <nav className={styles.pageNav} aria-label="On this page">
+      <span className={styles.pageNavTitle}>On this page</span>
+      <ol>
+        {PAGE_NAV.map((n, i) => (
+          <li key={n.id}>
+            <a href={`#${n.id}`} className={clsx(active === n.id && styles.navActive)} style={{'--h': progressHue(i, PAGE_NAV.length)}}>
+              <span className={styles.navNum}>{i + 1}</span>
+              {n.label}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
 export default function Home() {
   return (
     <Layout
       title="Governance and Membership"
-      description="How the Appia Foundation is governed, what your organisation agrees to, and how to join and onboard.">
+      description="How Appia is governed, what members sign and how to get started: governance, the Membership Agreement Package explained section by section, and onboarding.">
       <Hero />
       <main>
-        <Journey />
-        <Sections />
+        <div className={clsx('container', styles.withNav)}>
+          <div className={styles.navCol}>
+            <PageNav />
+          </div>
+          <div className={styles.mainCol}>
+            <About />
+            <SignedAsIs />
+            <JoiningFlow />
+            <Ready />
+            <Situations />
+            <Sections />
+            <Leadership />
+          </div>
+        </div>
       </main>
     </Layout>
   );
