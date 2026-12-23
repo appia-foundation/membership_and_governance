@@ -1,0 +1,227 @@
+/**
+ * Appia Foundation brand palette.
+ *
+ * Sampled from the official logo files. Every colour on the site comes from
+ * these variables, so this is the only place that needs to change.
+ */
+:root {
+  /* Brand colours sampled from the official Appia logo files */
+  --appia-navy: #25346c;
+  --appia-blue: #668dce;
+  --appia-teal: #549e98;
+  --appia-amber: #edb56b;
+
+  --appia-brand: var(--appia-navy);
+  --appia-brand-dark: #1b2750;
+  --appia-brand-light: var(--appia-blue);
+  --appia-hero-start: #151f42;
+  --appia-hero-mid: #25346c;
+  --appia-hero-end: #3f5ea3;
+  --appia-on-dark: #ffffff;
+  --appia-on-dark-muted: #d3dcf0;
+
+  --ifm-color-primary: var(--appia-brand);
+  --ifm-color-primary-dark: #212e61;
+  --ifm-color-primary-darker: #202c5d;
+  --ifm-color-primary-darkest: var(--appia-brand-dark);
+  --ifm-color-primary-light: #2a3b77;
+  --ifm-color-primary-lighter: #2d3f7d;
+  --ifm-color-primary-lightest: #3a509f;
+  --ifm-table-cell-padding: 0.5rem 0.75rem;
+  --appia-gradient: linear-gradient(135deg, var(--appia-hero-start) 0%, var(--appia-hero-mid) 55%, var(--appia-hero-end) 100%);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #8fb0e3;
+  --ifm-color-primary-dark: #7aa0de;
+  --ifm-color-primary-darker: #6e98dc;
+  --ifm-color-primary-darkest: #4a7cd0;
+  --ifm-color-primary-light: #a4c0ea;
+  --ifm-color-primary-lighter: #b0c9ed;
+  --ifm-color-primary-lightest: #cfdef5;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* The header is always dark, so the white Appia logo is readable in both colour modes. */
+.navbar {
+  --ifm-navbar-background-color: var(--appia-hero-start);
+  --ifm-navbar-link-color: var(--appia-on-dark);
+  --ifm-navbar-link-hover-color: #ffffff;
+  --ifm-menu-color: var(--appia-on-dark);
+  background: var(--appia-hero-start);
+  color: var(--appia-on-dark);
+}
+.navbar__title { color: var(--appia-on-dark); font-weight: 700; letter-spacing: 0.02em; }
+.navbar__logo img { height: 1.6rem; }
+.navbar .navbar__toggle,
+.navbar .clean-btn { color: var(--appia-on-dark); }
+.navbar svg[aria-label='(opens in new tab)'] { display: none; }
+
+/* "Become a Member" call to action, like the main Appia site */
+.navbar-cta {
+  background: var(--appia-teal);
+  color: #ffffff !important;
+  border-radius: 6px;
+  padding: 0.35rem 0.9rem;
+  margin-left: 0.5rem;
+  font-weight: 600;
+}
+.navbar-cta:hover { background: #468780; text-decoration: none; }
+
+.header-github-link:hover { opacity: 0.6; }
+.header-github-link:before {
+  content: '';
+  width: 24px;
+  height: 24px;
+  display: flex;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12' fill='%23ffffff'/%3E%3C/svg%3E") no-repeat;
+}
+
+.footer { --ifm-footer-background-color: var(--appia-hero-start); }
+.footer__logo { margin-bottom: 1rem; }
+
+table { display: table; width: 100%; }
+
+/* ---- Page polish ---- */
+.markdown h1 { font-size: 2.2rem; letter-spacing: -0.01em; }
+.markdown h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 3px solid var(--appia-blue);
+  display: inline-block;
+}
+.markdown h3 { color: var(--ifm-color-primary); }
+.markdown table {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 4px rgba(37, 52, 108, 0.06);
+}
+.markdown table th {
+  background: var(--appia-navy);
+  color: #fff;
+  border-color: var(--appia-navy);
+}
+[data-theme='dark'] .markdown table th { background: #2d3f7d; }
+.markdown table tr:nth-child(2n) { background: var(--ifm-color-emphasis-100); }
+.markdown details {
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  padding: 0.25rem 1.25rem 1rem;
+  background: var(--ifm-background-surface-color);
+  --ifm-alert-background-color: transparent;
+}
+.markdown details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.75rem 0;
+  color: var(--ifm-color-primary);
+}
+.markdown details > summary h2 { display: inline; }
+.markdown blockquote { border-left-color: var(--appia-teal); }
+.markdown code { border-radius: 4px; }
+.markdown .theme-admonition { border-radius: 10px; border-left-width: 6px; }
+.theme-doc-sidebar-container .menu__link--active { font-weight: 700; border-left: 3px solid var(--appia-teal); }
+.theme-doc-sidebar-container .menu__list-item-collapsible .menu__link { font-weight: 600; }
+article .badge, .markdown strong { letter-spacing: 0; }
+
+/* Copy buttons under each email template */
+.email-copy-bar { display: flex; gap: 0.6rem; margin: 1rem 0 0.5rem; flex-wrap: wrap; }
+.email-copy-btn {
+  cursor: pointer;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--appia-teal);
+  background: transparent;
+  color: var(--appia-teal);
+  font-weight: 700;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+.email-copy-btn:hover { background: var(--appia-teal); color: #fff; }
+.email-copy-primary { background: var(--appia-teal); color: #fff; }
+.email-copy-primary:hover { background: #468780; }
+
+/* ---- Progress colours: start (amber) to finish (navy) ----
+   Used by every process diagram so stage 1 always looks like "just started"
+   and the last stage always looks like "done". */
+:root {
+  --stage-1: #d97706;
+  --stage-2: #c58b0f;
+  --stage-3: #8f9a2a;
+  --stage-4: #3f9a6a;
+  --stage-5: #0f8f87;
+  --stage-6: #1f7fb0;
+  --stage-7: #2f63c4;
+  --stage-8: #2b48a0;
+  --stage-9: #25346c;
+  --stage-gradient: linear-gradient(90deg, var(--stage-1), var(--stage-3), var(--stage-5), var(--stage-7), var(--stage-9));
+}
+[data-theme='dark'] {
+  --stage-1: #f59e0b;
+  --stage-2: #e0b23a;
+  --stage-3: #b6c34a;
+  --stage-4: #5fc48d;
+  --stage-5: #2dd4bf;
+  --stage-6: #38bdf8;
+  --stage-7: #60a5fa;
+  --stage-8: #818cf8;
+  --stage-9: #a5b4fc;
+}
+.progress-key { display: flex; align-items: center; gap: 0.6rem; font-size: 0.8rem; font-weight: 700; color: var(--ifm-color-emphasis-700); margin: 0.5rem 0 1rem; }
+.progress-key__bar { flex: 0 0 9rem; height: 0.5rem; border-radius: 999px; background: var(--stage-gradient); }
+
+/* ---- Role colours (used by role cards, chips and badges) ---- */
+:root {
+  --role-sc: #15803d;
+  --role-pc: #166534;
+  --role-chair: #7c3aed;
+  --role-vice: #9f67f5;
+  --role-tf: #0d9488;
+  --role-editor: #2563eb;
+  --role-contrib: #db2777;
+  --role-nonmember: #6b7280;
+  --role-admin: #475569;
+  --role-wg: #0e7490;
+}
+[data-theme='dark'] {
+  --role-sc: #4ade80;
+  --role-pc: #86efac;
+  --role-chair: #a78bfa;
+  --role-vice: #c4b5fd;
+  --role-tf: #2dd4bf;
+  --role-editor: #60a5fa;
+  --role-contrib: #f472b6;
+  --role-nonmember: #9ca3af;
+  --role-admin: #94a3b8;
+  --role-wg: #22d3ee;
+}
+
+/* ---- Sidebar: larger, darker expand/collapse arrows ---- */
+:root {
+  --ifm-menu-link-sublist-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='%2325346c' d='M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z'></path></svg>");
+}
+[data-theme='dark'] {
+  --ifm-menu-link-sublist-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><path fill='%23cfdef5' d='M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z'></path></svg>");
+}
+.theme-doc-sidebar-container .menu__caret:before,
+.theme-doc-sidebar-container .menu__link--sublist-caret:after {
+  background-size: 1.6rem 1.6rem;
+  min-width: 1.6rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  filter: none;
+}
+.theme-doc-sidebar-container .menu__caret {
+  border-radius: 8px;
+  background: var(--ifm-color-emphasis-100);
+  margin-left: 0.25rem;
+}
+.theme-doc-sidebar-container .menu__caret:hover { background: var(--ifm-color-emphasis-200); }
+.theme-doc-sidebar-container .menu__list-item-collapsible { border-radius: 8px; }
+
+/* FAQ: compact question list */
+.faq details { margin: 0 0 0.5rem; padding: 0 1rem 0.25rem; border-left: 5px solid var(--appia-teal); }
+.faq details > summary { padding: 0.6rem 0; font-weight: 700; }
+.faq details[open] { box-shadow: 0 2px 10px rgba(37, 52, 108, 0.08); }
+.faq h2 { margin-top: 1.6rem; }
