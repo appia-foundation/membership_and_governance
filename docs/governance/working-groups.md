@@ -50,7 +50,7 @@ Short-lived groups that report to the Working Group.
 
 ## Marketing Committee {#committees}
 
-Sits under the Steering Committee. TO CONFIRM its remit and who may join.
+Sits under the Steering Committee. Members can join it through the [registration form](../onboarding/after-joining.md#1-registers).
 
 ## How the work is approved
 

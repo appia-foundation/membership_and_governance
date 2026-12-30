@@ -137,7 +137,7 @@ export default function JoiningFlow() {
         {active !== null && <StepPanel i={active} onClose={() => setActive(null)} onGo={setActive} />}
 
         <p className={styles.footnote}>
-          Questions at any step: contact the <a href="https://appiafoundation.org/" target="_blank" rel="noopener noreferrer">Appia team</a> (TO CONFIRM contact address). Timings depend mostly on your organisation's internal review.
+          Questions at any step: contact the <a href="https://appiafoundation.org/" target="_blank" rel="noopener noreferrer">Appia team</a>. Timings depend mostly on your organisation's internal review.
         </p>
       </div>
     </section>

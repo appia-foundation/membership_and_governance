@@ -25,7 +25,7 @@ Financial support is given as a member of the Linux Foundation. Linux Foundation
 
 <span class="label">What it means for you</span>
 
-The Project Charter requires it for Steering and General Members ([PC §4](project-charter.md#pc-4)). It can be added in the same application. TO CONFIRM how this applies to Contributor Members.
+The Project Charter requires it for Steering and General Members ([PC §4](project-charter.md#pc-4)). It can be added in the same application.
 
 </details>
 

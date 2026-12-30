@@ -5,7 +5,51 @@ sidebar_label: FAQ
 description: 'Short answers on joining, the agreement, IP, participation and fees.'
 ---
 
-Not answered here? Contact the [Appia team](https://appiafoundation.org/).
+Questions in the order people usually ask them, from first look to after you join. Not answered here? Contact the [Appia team](https://appiafoundation.org/).
+
+## About Appia
+
+<details>
+<summary>What is Appia?</summary>
+
+An open foundation, launched by the Linux Foundation in June 2026, that writes specifications for showing AI conforms to international standards and regulatory expectations. [What is Appia?](../discover/what-is-appia.md)
+
+</details>
+
+<details>
+<summary>Why should my organisation join?</summary>
+
+To help write the criteria AI will be assessed against, see the work as it happens and work with peers across the AI value chain. [Why join?](../discover/why-join.md)
+
+</details>
+
+<details>
+<summary>Who can join?</summary>
+
+Organisations with a direct and material interest in the work ([PC §7](../membership-agreement/project-charter.md#pc-7)). Membership covers your Affiliates, and any number of your people can take part.
+
+</details>
+
+<details>
+<summary>Can individuals join?</summary>
+
+Membership is by organisation. Individuals take part through a member organisation, or, if a Working Group invites them, by signing the [Non-Member Agreement](../membership-agreement/appendix-c-non-member.md).
+
+</details>
+
+<details>
+<summary>Do we need to build AI to join?</summary>
+
+No. Appia is for the whole AI value chain: providers, integrators, component suppliers, deployers, assessment bodies and insurers. [Who it is for](../discover/what-is-appia.md#who-it-is-for)
+
+</details>
+
+<details>
+<summary>Can we take part before we join?</summary>
+
+A Working Group can invite a non-member to give feedback or take part, under the [Non-Member Agreement](../membership-agreement/appendix-c-non-member.md).
+
+</details>
 
 ## Before you join
 
@@ -13,6 +57,13 @@ Not answered here? Contact the [Appia team](https://appiafoundation.org/).
 <summary>What does it cost?</summary>
 
 Steering US$50,000, General US$25,000, Contributor US$1,000 a year, plus Linux Foundation membership for Steering and General. [Levels and fees](../onboarding/membership-levels.md)
+
+</details>
+
+<details>
+<summary>Which level is right for us?</summary>
+
+Steering if you want a say in Appia's direction, General to work and vote on every specification, Contributor to take part in selected groups. [Which level is right for us?](../onboarding/membership-levels.md#which-level)
 
 </details>
 
@@ -81,6 +132,13 @@ It starts on countersignature and continues until you withdraw or are terminated
 
 </details>
 
+<details>
+<summary>How long does joining take?</summary>
+
+It depends mostly on your own legal review and internal approval. Start the legal review early, with the [page-by-page walkthrough](../membership-agreement/what-you-sign.md).
+
+</details>
+
 ## Intellectual property
 
 <details>
@@ -138,13 +196,6 @@ Consensus; failing that, 75% of Active Voting Members, one vote per member. [Dec
 <summary>Why can't we vote?</summary>
 
 Only Steering and General Members active in the last 3 months count, and Contributors do not take part in Supermajority decisions. [Rules](../governance/decision-making.md#consensus-then-supermajority)
-
-</details>
-
-<details>
-<summary>Can non-members take part?</summary>
-
-Yes, with Working Group approval and a signed Non-Member Agreement. [Appendix C](../membership-agreement/appendix-c-non-member.md)
 
 </details>
 

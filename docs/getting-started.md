@@ -29,7 +29,7 @@ Appia develops an internationally aligned framework of **AI conformity specifica
   {icon: '📧', title: 'Approved domain', text: 'Your people register with a work email on an approved member domain.', to: '/docs/onboarding/after-joining#approved-domains'},
 ]} />
 
-**Contact:** the [Appia team](https://appiafoundation.org/) (joining, the agreement, invoices, onboarding and access). TO CONFIRM contact address.
+**Contact:** the [Appia team](https://appiafoundation.org/) for questions about joining, the agreement, invoices, onboarding and access.
 
 :::caution Not legal advice
 This guide explains the agreement and does not amend it. The PDF and executed agreements prevail.

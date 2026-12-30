@@ -12,6 +12,8 @@ export const STAGES = [
 
 // Which stage each page belongs to (by doc id). Pages not listed show no bar.
 export const PAGE_STAGE = {
+  'discover/what-is-appia': 1,
+  'discover/why-join': 1,
   'onboarding/membership-levels': 1,
   'membership-agreement/index': 1,
   'membership-agreement/intellectual-property': 1,

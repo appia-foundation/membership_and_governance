@@ -24,7 +24,7 @@ Deliverables move from Draft to Working Group Approved to Final ([the approval p
 
 | Stage | Copyright | Patents | If you leave Appia |
 | --- | --- | --- | --- |
-| **Contribution** | Licence to the Project, perpetual and royalty-free | Declare known patents under the Common Patent Policy (TO CONFIRM process) | Licence already given stays |
+| **Contribution** | Licence to the Project, perpetual and royalty-free | Declare known patents under the Common Patent Policy | Licence already given stays |
 | **Draft Deliverable** | Collective work belongs to the Project | As above | Commitments for portions in a Draft before you left continue ([PC §11.4](project-charter.md#pc-11)) |
 | **Final Deliverable** | Released under CC BY-ND 4.0 unless the Steering Committee designates another licence | Common Patent Policy applies to the Final Deliverable | As above |
 
@@ -58,7 +58,6 @@ with ITU, ISO and IEC terms read as Appia terms (Project, Working Group, Final D
 | If you sell a patent | The commitment travels with it: transfer documents must bind the buyer and later buyers ([Appendix B §B.2](working-group-charters.md#b-patent-general)) |
 | Exclusion Notices (Appendix D) | Not used: they apply only to the royalty-free patent modes, which this Working Group did not select |
 
-TO CONFIRM: how and when patent declarations are collected for Appia deliverables.
 
 ## Leaving Appia {#leaving}
 

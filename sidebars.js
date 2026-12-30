@@ -1,10 +1,16 @@
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
-// The guide follows the member journey: before you join, joining, onboarding.
+// The guide follows the member journey: discover Appia, before you join, joining, onboarding.
 // Governance and reference material follow. The "Next" and "Previous" links at
 // the foot of each page use this order.
 const sidebars = {
   guide: [
     'getting-started',
+    {
+      type: 'category',
+      label: 'Discover Appia',
+      collapsed: true,
+      items: ['discover/what-is-appia', 'discover/why-join'],
+    },
     {
       type: 'category',
       label: '1 · Before you join',
@@ -52,7 +58,7 @@ const sidebars = {
       type: 'category',
       label: 'Reference',
       collapsed: true,
-      items: ['reference/faq', 'reference/glossary', 'reference/open-questions'],
+      items: ['reference/faq', 'reference/glossary'],
     },
   ],
 };

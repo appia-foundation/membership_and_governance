@@ -127,7 +127,7 @@ export const STEPS = [
     todo: [
       'Welcome email to your contacts with the onboarding steps for your people.',
       'Steering Members designate their Steering Committee participant.',
-      'Your organisation\'s email domain is added to the approved member domains (TO CONFIRM who does this).',
+      'Your organisation\'s email domain is added to the approved member domains.',
     ],
     links: [{label: 'After you join', to: '/docs/onboarding/after-joining'}],
   },
