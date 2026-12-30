@@ -4,8 +4,8 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
-import JoiningFlow from '@site/src/components/JoiningFlow';
 import JoinLinks from '@site/src/components/JoinLinks';
+import JoiningFlow from '@site/src/components/JoiningFlow';
 import {LINKS} from '@site/src/components/JoiningFlow/steps';
 
 import {progressHue} from '@site/src/components/Visual';
@@ -20,7 +20,7 @@ const ABOUT = [
     label: 'Leadership',
     text: (
       <>
-        The <Link to="/docs/governance/overview#chair">Appia Chair</Link> leads the Steering Committee and countersigns for the Project.
+        The <Link to="/docs/governance/overview#chair">Appia Chair</Link> leads the Steering Committee and countersigns for the Project. <Link to="/docs/governance/overview#leadership">Roles</Link>
       </>
     ),
   },
@@ -53,7 +53,8 @@ const STAGE_SITUATIONS = [
 ];
 
 const SECTIONS = [
-  {kicker: 'Governance', title: 'How Appia is organised', description: 'The Steering Committee, the Chair, Working Groups and committees.', to: '/docs/governance/overview'},
+  {kicker: 'Governance', title: 'How Appia is organised', description: 'The Steering Committee, the Chair and the structure.', to: '/docs/governance/overview'},
+  {kicker: 'Governance', title: 'Working Groups and task forces', description: 'The Working Group, the six Core Specification task forces and Conformity Assessment.', to: '/docs/governance/working-groups'},
   {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Final Deliverable.', to: '/docs/governance/decision-making'},
   {kicker: 'Reference', title: 'FAQ', description: 'Short answers before you join, while you join and after you join.', to: '/docs/reference/faq'},
   {kicker: 'Reference', title: 'Glossary', description: 'Defined terms from the agreement.', to: '/docs/reference/glossary'},
@@ -83,7 +84,7 @@ function Hero() {
           ))}
         </div>
         <a className={styles.textButton} href="#how-joining-works">
-          How joining and signing work ↓
+          How joining works ↓
         </a>
       </div>
     </header>
@@ -141,23 +142,6 @@ function Ready() {
   );
 }
 
-function Leadership() {
-  return (
-    <section id="leadership" className={styles.sections}>
-      <div className="container">
-        <Heading as="h2">Appia leadership</Heading>
-        <p className={styles.lede}>
-          The Chair leads the Steering Committee and countersigns Membership Agreements for the Project. Each Working
-          Group has its own Chair. The roles, and how they work together, are set out in the{' '}
-          <a href="https://appia-foundation.github.io/governance_and_process_guidelines/docs/roles" target="_blank" rel="noopener noreferrer">
-            Governance and Process guidelines
-          </a>.
-        </p>
-      </div>
-    </section>
-  );
-}
-
 function Situations() {
   return (
     <section id="where-are-you" className={styles.situations}>
@@ -206,10 +190,9 @@ function Sections() {
 const PAGE_NAV = [
   {id: 'about', label: 'About this guide'},
   {id: 'how-joining-works', label: 'How joining works'},
-  {id: 'ready', label: 'Ready to join?'},
   {id: 'where-are-you', label: 'Where are you?'},
   {id: 'explore', label: 'Governance and reference'},
-  {id: 'leadership', label: 'Appia leadership'},
+  {id: 'ready', label: 'Ready to join?'},
 ];
 
 function PageNav() {
@@ -265,10 +248,9 @@ export default function Home() {
             <About />
             <SignedAsIs />
             <JoiningFlow />
-            <Ready />
             <Situations />
             <Sections />
-            <Leadership />
+            <Ready />
           </div>
         </div>
       </main>

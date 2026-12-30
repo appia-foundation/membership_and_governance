@@ -1,64 +1,57 @@
 ---
 sidebar_position: 3
-title: Working Groups
-description: 'The Architecture and Foundational Specifications Working Group, its IP terms and who can take part, plus committees and ad hoc groups.'
+title: Working Groups, task forces and committees
+sidebar_label: Working Groups and task forces
+description: 'The Architecture and Foundational Specifications Working Group, its Core Specification task forces, the Conformity Assessment task force, ad hoc groups and the Marketing Committee.'
 ---
 
 <Summary>
 
-The **Architecture and Foundational Specifications Working Group** develops Appia's architecture and specifications under its [charter](../membership-agreement/working-group-charters.md), in Traditional Mode ([Appendix A](../membership-agreement/working-group-charters.md#appendix-a)).
+Appia has a **single chartered Working Group**, the **Architecture and Foundational Specifications Working Group**. It develops the Appia architecture and the six **Core Specifications** through one task force per specification, plus a **Conformity Assessment** task force. Ad hoc groups take on short pieces of work and report to the Working Group. The **Marketing Committee** sits under the Steering Committee.
 
 </Summary>
 
-## What it delivers
+## The Working Group {#working-group}
 
-<Cards cols={3} items={[
-  {icon: '🔗', title: 'Trust across the AI supply chain', text: 'Architecture and specifications that support trust between parties.'},
-  {icon: '🏭', title: 'Sector-specific aspects', text: 'Room for industry- and sector-specific requirements.'},
-  {icon: '✅', title: 'Conformity assessment basis', text: 'Foundations for conformity-assessment specifications, including evaluation criteria.'},
-]} />
-
-## IP terms
-
-<Facts items={[
-  {value: 'Grant to Project', label: 'Copyright', note: 'Project owns the collective work'},
-  {value: 'CC BY-ND 4.0', label: 'Public release', note: 'unless the SC designates another'},
-  {value: 'International Mode', label: 'Patents', note: 'Common Patent Policy'},
-]} />
-
-[Intellectual property in detail](../membership-agreement/intellectual-property.md)
-
-## Who can take part
-
-| Level | Participation |
-| --- | --- |
-| Steering, General | Full, with votes ([PC §5](../membership-agreement/project-charter.md#pc-5)) |
-| Contributor | If designated by the Steering Committee; no Supermajority vote |
-| Non-member | With Working Group approval and a signed [Non-Member Agreement](../membership-agreement/appendix-c-non-member.md) |
+Runs under its [Working Group Charter](../membership-agreement/working-group-charters.md) in Traditional Mode. Its aims are to support trust across the AI supply chain, accommodate sector-specific aspects, and form the basis for conformity-assessment specifications, including evaluation criteria.
 
 :::warning Joining is a legal act
-Your organisation is bound by the Working Group Charter as soon as it **contributes** or **joins the member list** ([PC §22.9](../membership-agreement/project-charter.md#pc-22)).
+Your organisation is bound by the Working Group Charter, including its [IP terms](../membership-agreement/intellectual-property.md), as soon as it **contributes** or **joins the member list** ([PC §22.9](../membership-agreement/project-charter.md#pc-22)). Who may take part at each level: [Levels and fees](../onboarding/membership-levels.md#full-comparison). Non-members need the [Non-Member Agreement](../membership-agreement/appendix-c-non-member.md).
 :::
 
-## How a specification is approved
+## Core Specification task forces {#task-forces}
 
-<Flow label="Specification approval" steps={[
-  {title: 'Draft Deliverable', role: 'twg', who: 'Working Group'},
-  {title: 'WG Approved', role: 'twg', who: 'Working Group'},
-  {title: 'Final Deliverable', role: 'sc', text: 'At least 30 days later'},
-  {title: 'Published', role: 'chair', who: 'Project Chair'},
-]} />
+The six Core Specifications are developed together in the [core-specifications](https://github.com/appia-foundation/core-specifications) repository and released together as **Core Specification v1.0**, once the Working Group and the Steering Committee approve them. Implementers can adopt them modularly. Each task force works on its specification's branch, led by its editors.
 
-Detail: [Decision making](decision-making.md) · Day-to-day process: [Governance and Process guidelines](https://appia-foundation.github.io/governance_and_process_guidelines/)
+| # | Specification (task force) | Reference tier |
+| --- | --- | --- |
+| 00 | [Core Specification](https://github.com/appia-foundation/core-specifications/tree/spec/00-core-specification/specs/00-core-specification): front cover for the set | Front cover (proposal) |
+| 01 | [Typology of Objects of Conformity](https://github.com/appia-foundation/core-specifications/tree/spec/01-objects-of-conformity/specs/01-objects-of-conformity) | 1: normative |
+| 02 | [Responsibilities and Interface Agreements Framework](https://github.com/appia-foundation/core-specifications/tree/spec/02-responsibilities-interface-agreements/specs/02-responsibilities-interface-agreements) | 1: normative |
+| 03 | [Organizational Risk Management](https://github.com/appia-foundation/core-specifications/tree/spec/03-organizational-risk-management/specs/03-organizational-risk-management) | 2: modular / substitutable |
+| 04 | [AI System Risk Management](https://github.com/appia-foundation/core-specifications/tree/spec/04-ai-system-risk-management/specs/04-ai-system-risk-management) | 2: modular / substitutable |
+| 05 | [Management System](https://github.com/appia-foundation/core-specifications/tree/spec/05-management-system/specs/05-management-system) | 2: modular / substitutable |
+| 06 | [AI System Technical Requirements](https://github.com/appia-foundation/core-specifications/tree/spec/06-ai-system-technical-requirements/specs/06-ai-system-technical-requirements) | 1: normative |
 
-## Committees and ad hoc groups {#other-groups}
+Reference tiers come from the task force on relationships between the Core Specifications. Tier 3 covers informative guidance and pre-publication drafts. Editors, co-editors and contacts are listed in the repository ([README](https://github.com/appia-foundation/core-specifications#readme) and [roles and contacts](https://github.com/appia-foundation/core-specifications/blob/dev/docs/roles-and-contacts.md)). The repositories are private: access comes with [registration](../onboarding/after-joining.md).
 
-Members can also join these groups through the [registration form](../onboarding/after-joining.md#1-registers):
+### Conformity Assessment task force {#conformity-assessment}
+
+Shapes the future Appia conformity assessment ecosystem. It works in its own repository, [TF-Conformity-Assessment](https://github.com/appia-foundation/TF-Conformity-Assessment), using the same working model, and its issues appear on the shared [project board](https://github.com/orgs/appia-foundation/projects/9). Changes to a Core Specification go through the core-specifications repository.
+
+## Ad hoc groups {#ad-hoc-groups}
+
+Short-lived groups that report to the Working Group.
 
 | Group | Notes |
 | --- | --- |
-| Marketing Committee | |
-| EU AI Act Ad hoc group | Includes the Risk Management sub group |
+| EU AI Act Ad hoc group | Includes the Risk Management sub group. Proponents report to the Working Group and coordinate with the spec editors. |
 | Publication Material Ad hoc group | |
 
-TO CONFIRM: the remit of each group, whether any operates under a Working Group Charter, and who may join.
+## Marketing Committee {#committees}
+
+Sits under the Steering Committee. TO CONFIRM its remit and who may join.
+
+## How the work is approved
+
+Every specification follows the same path, from Draft to Working Group Approved to Final Deliverable: [Decision making](decision-making.md#deliverable-path). Day-to-day process (contributions, meetings, GitHub): [Governance and Process guidelines](https://appia-foundation.github.io/governance_and_process_guidelines/).

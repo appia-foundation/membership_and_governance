@@ -14,13 +14,6 @@ Read page 26 and **sign page 27** (area ③).
 
 Appia's funds are held in a **Linux Foundation Directed Fund**, the **Appia Fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**. Its signature block (PDF p. 27) is [signing area ③](what-you-sign.md#three-areas).
 
-<Facts items={[
-  {value: 'US$50k / 25k / 1k', label: 'Steering / General / Contributor'},
-  {value: '30 days', label: 'Payment due'},
-  {value: 'Non-refundable', label: 'Fees'},
-  {value: '9% / 6%', label: 'LF G&A fee', note: 'first US$1M / above'},
-]} />
-
 ## §1 Membership {#sa-1}
 
 <details>

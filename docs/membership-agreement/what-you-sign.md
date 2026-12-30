@@ -80,16 +80,7 @@ The governance and legal terms for every member. It is not signed separately.
 </StepRow>
 <StepRow label="What it does">
 
-| Topic | In short |
-| --- | --- |
-| Membership levels | Steering, General and Contributor rights ([§5](project-charter.md#pc-5)) |
-| Steering Committee | One participant designated by each Steering Member ([§6.3](project-charter.md#pc-6)) |
-| Decisions | Consensus first; a 75% Supermajority Vote where needed ([§6.4](project-charter.md#pc-6)) |
-| Contributions | Only what you have the rights to contribute ([§10](project-charter.md#pc-10)) |
-| Leaving | Withdraw at any time in writing; commitments made stay ([§11](project-charter.md#pc-11)) |
-| Confidentiality | Nothing is confidential; non-public material stays non-public ([§14](project-charter.md#pc-14)) |
-| Conduct | JDF Antitrust Policy and Code of Conduct ([§16](project-charter.md#pc-16), [§18](project-charter.md#pc-18)) |
-| Law | Delaware ([§21](project-charter.md#pc-21)) |
+Sets membership levels, the Steering Committee, how decisions are made, contribution rules, withdrawal, confidentiality, antitrust, conduct and governing law.
 
 </StepRow>
 <StepRow label="Your action">
@@ -169,7 +160,7 @@ An agreement with **the Linux Foundation** for your annual fee to the Appia Fund
 </StepRow>
 <StepRow label="What it does">
 
-It commits your fee: US$50,000 a year (Steering), US$25,000 (General) or US$1,000 (Contributor). The fee is due within 30 days of signing and of each anniversary, and is non-refundable. The Linux Foundation countersigns. [Explained](sponsorship-agreement.md)
+It commits your annual fee for your [level](../onboarding/membership-levels.md), on the [payment terms](sponsorship-agreement.md#sa-2) in the agreement. The Linux Foundation countersigns.
 
 </StepRow>
 <StepRow label="Your action">
@@ -239,5 +230,3 @@ None. Watch for the welcome email and start [onboarding](../onboarding/after-joi
 | 21 | [Developer Certificate of Origin](https://developercertificate.org/) | Non-members' code contributions |
 
 </details>
-
-<JoinLinks />

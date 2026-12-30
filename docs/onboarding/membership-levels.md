@@ -5,11 +5,7 @@ sidebar_label: Levels and fees
 description: 'Rights and fees for Steering, General and Contributor members.'
 ---
 
-<Pricing tiers={[
-  {name: 'Steering', price: 'US$50,000', highlight: true, points: ['Steering Committee seat', 'All Working Groups, with a vote', 'Appeal procedural errors to the Chair', '+ Linux Foundation membership']},
-  {name: 'General', price: 'US$25,000', points: ['All Working Groups, with a vote', 'Counts as an Active Voting Member', '+ Linux Foundation membership']},
-  {name: 'Contributor', price: 'US$1,000', points: ['Working Groups designated by the Steering Committee', 'No Supermajority vote', 'No Linux Foundation membership needed']},
-]} />
+Three levels. They differ in Steering Committee participation, voting and fees; every level gets access to Appia's tools and channels.
 
 ## Full comparison
 
@@ -30,14 +26,7 @@ The Project Charter ties the Sponsorship Agreement and Linux Foundation membersh
 
 ## Payment terms
 
-<Facts items={[
-  {value: '30 days', label: 'Payment due', note: 'from signing and each anniversary'},
-  {value: 'Non-refundable', label: 'Including on withdrawal'},
-  {value: 'Calendar year', label: 'Renewal cycle', note: 'after a stub invoice in year one'},
-  {value: '90 days', label: 'Notice of fee changes', note: 'before the term ends'},
-]} />
-
-Paid in US dollars to the Linux Foundation **Appia Fund**. [Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md)
+Fees are annual, in US dollars, due within 30 days and non-refundable. [Invoicing, the first-year stub period and renewal](../membership-agreement/sponsorship-agreement.md#sa-2)
 
 ## Changing level
 
