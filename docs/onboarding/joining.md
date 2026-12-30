@@ -5,8 +5,6 @@ sidebar_label: 'How joining and signing work'
 description: 'The nine steps from review to active member, how signing works and what to have ready.'
 ---
 
-import JoiningFlow from '@site/src/components/JoiningFlow';
-
 <Summary>
 
 You submit your intent to join at [join.appiafoundation.org](https://join.appiafoundation.org/). Once the application is validated, the agreement goes by DocuSign to your Authorised Signatory, then to the Appia Chair to countersign. When it is fully executed, the Appia PM starts onboarding. Most of the elapsed time is your own legal review and internal approval, so start those early.
@@ -29,11 +27,11 @@ One person can hold several roles. Each contact needs a corporate email address.
 
 ## The nine steps {#nine-steps}
 
-<JoiningFlow />
+Joining takes nine steps in three stages, from reviewing the agreement to your people getting access. [See the nine steps](/#how-joining-works): select any step for what happens, who does it and the links you need.
 
 ## Signing {#how-signing-works}
 
-Signing is steps 4 to 7 above. Your signatory completes [three areas](../membership-agreement/what-you-sign.md#three-areas): the membership level and signature block on PDF page 2, and the Sponsorship Agreement signature on page 27.
+Signing is steps 4 to 7. Your signatory completes [three areas](../membership-agreement/what-you-sign.md#three-areas): the membership level and signature block on PDF page 2, and the Sponsorship Agreement signature on page 27.
 
 :::tip Avoid delays
 - Send questions, not redlines: the agreement is [signed as is](../membership-agreement/index.md#signed-as-is).

@@ -307,3 +307,48 @@
 .card { padding-top: 0.6rem; padding-bottom: 0.6rem; }
 
 .stage { display: block; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); margin-bottom: 0.1rem; }
+
+/* Step details panel: opens over the page when a step box is selected. */
+.dnode { cursor: pointer; }
+.backdrop {
+  position: fixed; inset: 0; z-index: 400;
+  display: flex; align-items: center; justify-content: center; padding: 1.25rem;
+  background: rgba(20, 28, 48, 0.42); backdrop-filter: blur(2px);
+  animation: fade 0.15s ease;
+}
+.panel {
+  --pc: hsl(var(--h) var(--sat) var(--strong-l));
+  --ptint: hsl(var(--h) var(--sat) var(--tint-l));
+  position: relative; width: min(640px, 100%); max-height: calc(100vh - 2.5rem); overflow-y: auto;
+  padding: 1.25rem 1.4rem 1rem; border-radius: 14px; outline: none;
+  border-top: 6px solid var(--pc);
+  background: linear-gradient(var(--ptint), var(--ifm-background-surface-color) 9rem);
+  box-shadow: 0 18px 48px rgba(10, 20, 45, 0.35);
+  font-size: 0.95rem;
+  animation: pop 0.16s ease;
+}
+@keyframes pop { from { opacity: 0; transform: translateY(6px) scale(0.98); } to { opacity: 1; transform: none; } }
+.panelHead { display: flex; gap: 0.8rem; align-items: flex-start; margin-bottom: 0.6rem; }
+.panelNum {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--pc); color: #fff; font-weight: 700;
+}
+:global([data-theme='dark']) .panelNum { color: #101620; }
+.panel .stepTitle { font-size: 1.2rem; }
+.close {
+  flex: none; margin-left: auto; width: 2rem; height: 2rem; border-radius: 50%;
+  border: 1px solid var(--ifm-color-emphasis-300); background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base); font-size: 1.3rem; line-height: 1; cursor: pointer;
+}
+.close:hover { background: var(--ifm-color-emphasis-200); }
+.panel .badge { padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+.panel .todoLabel { margin-top: 0.9rem; }
+.panelNav {
+  display: flex; justify-content: space-between; gap: 0.5rem;
+  margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+.panelNav button {
+  border: none; background: none; padding: 0.25rem 0; cursor: pointer;
+  color: var(--ifm-link-color); font: inherit; font-size: 0.88rem; font-weight: 600;
+}
+.panelNav button:disabled { color: var(--ifm-color-emphasis-400); cursor: default; }

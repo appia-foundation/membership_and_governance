@@ -5,6 +5,7 @@ import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
 import JoinLinks from '@site/src/components/JoinLinks';
+import JoiningFlow from '@site/src/components/JoiningFlow';
 import {LINKS} from '@site/src/components/JoiningFlow/steps';
 
 import {progressHue} from '@site/src/components/Visual';
@@ -82,9 +83,9 @@ function Hero() {
             </Link>
           ))}
         </div>
-        <Link className={styles.textButton} to="/docs/onboarding/joining">
-          How joining and signing work →
-        </Link>
+        <a className={styles.textButton} href="#how-joining-works">
+          How joining works ↓
+        </a>
       </div>
     </header>
   );
@@ -188,6 +189,7 @@ function Sections() {
 // "On this page" menu for the cover page. Highlights the section being read.
 const PAGE_NAV = [
   {id: 'about', label: 'About this guide'},
+  {id: 'how-joining-works', label: 'How joining works'},
   {id: 'where-are-you', label: 'Where are you?'},
   {id: 'explore', label: 'Governance and reference'},
   {id: 'ready', label: 'Ready to join?'},
@@ -245,6 +247,7 @@ export default function Home() {
           <div className={styles.mainCol}>
             <About />
             <SignedAsIs />
+            <JoiningFlow />
             <Situations />
             <Sections />
             <Ready />
