@@ -98,7 +98,7 @@ const config = {
             items: [
               {label: 'Governance overview', to: '/docs/governance/overview'},
               {label: 'Steering Committee', to: '/docs/governance/overview#steering-committee'},
-              {label: 'Working Groups', to: '/docs/governance/working-groups'},
+              {label: 'Working Groups and task forces', to: '/docs/governance/working-groups'},
               {label: 'Decision making', to: '/docs/governance/decision-making'},
             ],
           },

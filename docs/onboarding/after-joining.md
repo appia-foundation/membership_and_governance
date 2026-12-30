@@ -26,13 +26,7 @@ Complete the **[Appia registration form](https://docs.google.com/forms/d/1C72_DK
 - your **GitHub username**, needed for the private repositories ([create a GitHub account](https://github.com/signup) if you do not have one);
 - the groups you want to join.
 
-| Group | Notes |
-| --- | --- |
-| Architecture WG | The Architecture and Foundational Specifications Working Group |
-| Marketing Committee | |
-| EU AI Act Ad hoc group | |
-| Risk Management sub group | Sits within the EU AI Act Ad hoc group |
-| Publication Material Ad hoc group | |
+The form offers: **Architecture WG**, **Marketing Committee**, **EU AI Act Ad hoc group**, **Risk Management sub group** and **Publication Material Ad hoc group**. What each group does: [Working Groups and committees](../governance/working-groups.md).
 
 :::warning Joining a Working Group binds your organisation
 Choosing a Working Group adds your organisation to its member list, which binds it to the Working Group Charter and its IP terms ([PC §22.9](../membership-agreement/project-charter.md#pc-22)). Contributor Members may join only the Working Groups the Steering Committee designates.
@@ -63,12 +57,6 @@ The [Code of Conduct](../membership-agreement/project-charter.md#pc-18) applies 
 
 Read [Technical orientation](technical-orientation.md): what Appia delivers, where the work lives and how to contribute.
 
-## Remember
-
-<Cards cols={3} items={[
-  {icon: '🔓', title: 'Not confidential, not public', text: 'Bring nothing confidential; publish nothing non-public without approval.', to: '/docs/membership-agreement/project-charter#pc-14'},
-  {icon: '🚫', title: 'Antitrust', text: 'No pricing, market or customer discussions.', to: '/docs/membership-agreement/project-charter#pc-16'},
-  {icon: '🗓️', title: 'Take part', text: 'Voting counts members active in the last 3 months.', to: '/docs/governance/decision-making'},
-]} />
+Before your first meeting, read the [ground rules](../getting-started.md#ground-rules): confidentiality, antitrust and taking part.
 
 **Help:** the [Appia team](https://appiafoundation.org/) (TO CONFIRM contact address).

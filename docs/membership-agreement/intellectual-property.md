@@ -20,13 +20,7 @@ When your organisation Joins the **Architecture and Foundational Specifications 
 
 ## What happens to your IP, stage by stage {#lifecycle}
 
-<Flow label="IP lifecycle" steps={[
-  {title: 'Contribute', role: 'org', text: 'Copyright licence to the Project'},
-  {title: 'Draft Deliverable', role: 'twg', text: 'Approved by the Working Group as the basis for further work'},
-  {title: 'WG Approved', role: 'twg', text: 'Working Group agrees the scope objectives are met'},
-  {title: 'Final Deliverable', role: 'sc', text: 'At least 30 days later; Common Patent Policy applies'},
-  {title: 'Published', role: 'chair', who: 'Project Chair', text: 'With its licensing terms and disclaimer'},
-]} />
+Deliverables move from Draft to Working Group Approved to Final ([the approval path](../governance/decision-making.md#deliverable-path)). Your IP position at each stage:
 
 | Stage | Copyright | Patents | If you leave Appia |
 | --- | --- | --- | --- |

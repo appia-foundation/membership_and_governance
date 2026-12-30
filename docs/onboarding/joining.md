@@ -13,21 +13,6 @@ You submit your intent to join at [join.appiafoundation.org](https://join.appiaf
 
 </Summary>
 
-<JoinLinks />
-
-## How signing works {#how-signing-works}
-
-<Flow label="How signing works" steps={[
-  {title: 'Agreement sent by DocuSign', role: 'lf', text: 'To the Authorised Signatory named in your application'},
-  {title: 'Signatory signs', role: 'org', who: 'Your signatory', text: 'The three areas, signed as is', to: '/docs/membership-agreement/what-you-sign#three-areas'},
-  {title: 'Countersigned', role: 'chair', text: 'Appia Chair (Membership Agreement); Linux Foundation (Sponsorship Agreement)'},
-  {title: 'Fully executed', role: 'lf', text: 'PM notified, invoice issued, onboarding starts'},
-]} />
-
-<SignAreas compact />
-
-<JoiningFlow />
-
 ## Have ready {#have-ready}
 
 | Item | Why |
@@ -42,9 +27,19 @@ You submit your intent to join at [join.appiafoundation.org](https://join.appiaf
 
 One person can hold several roles. Each contact needs a corporate email address.
 
+## The nine steps {#nine-steps}
+
+<JoiningFlow />
+
+## Signing {#how-signing-works}
+
+Signing is steps 4 to 7 above. Your signatory completes [three areas](../membership-agreement/what-you-sign.md#three-areas): the membership level and signature block on PDF page 2, and the Sponsorship Agreement signature on page 27.
+
 :::tip Avoid delays
 - Send questions, not redlines: the agreement is [signed as is](../membership-agreement/index.md#signed-as-is).
 - Use the same legal entity as your Linux Foundation membership, and the full postal address.
 - Allow for the first-year stub invoice in purchase orders ([Sponsorship §2](../membership-agreement/sponsorship-agreement.md#sa-2)).
 - Tell us before countersignature if your signatory changes.
 :::
+
+<JoinLinks />
