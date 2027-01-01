@@ -11,14 +11,9 @@ Onboarding starts when the agreement is fully executed: the Appia PM sends a wel
 
 </Summary>
 
-<Flow label="Participant onboarding" steps={[
-  {title: 'Register', role: 'org', who: 'Each participant', text: 'Registration form, work email', to: '#1-registers'},
-  {title: 'Domain checked', role: 'pm', text: 'Approved member domain', to: '#approved-domains'},
-  {title: 'Access granted', role: 'pm', text: 'GitHub, Drive, Slack, meetings, lists', to: '#3-gets-access'},
-  {title: 'Get oriented', role: 'org', who: 'Each participant', text: 'Repositories and how to contribute', to: '/docs/onboarding/technical-orientation'},
-]} />
+<StepCards label="Participant onboarding">
 
-## 1. Registers {#1-registers}
+<StepCard id="1-registers" title="Register" role="org" who="Each participant" text="Registration form, work email">
 
 Complete the **[Appia registration form](https://docs.google.com/forms/d/1C72_DKitZ-p126ewgB1XqeCu57ugvtNI_76dhxYiPwM/viewform)**. You will need:
 
@@ -32,13 +27,17 @@ The form offers: **Architecture WG**, **Marketing Committee**, **EU AI Act Ad ho
 Choosing a Working Group adds your organisation to its member list, which binds it to the Working Group Charter and its IP terms ([PC §22.9](../membership-agreement/project-charter.md#pc-22)). Contributor Members may join only the Working Groups the Steering Committee designates.
 :::
 
-## 2. Approved member domains {#approved-domains}
+</StepCard>
+
+<StepCard id="approved-domains" title="Domain checked" role="pm" text="Approved member domain">
 
 Requests are checked against the **approved member domains**. If your email domain is not registered to a member organisation, the request cannot be approved. Personal addresses are not accepted.
 
 If your request is declined because your domain is not recognised, ask your organisation's Primary Contact to get in touch with the [Appia team](https://appiafoundation.org/).
 
-## 3. Gets access {#3-gets-access}
+</StepCard>
+
+<StepCard id="3-gets-access" title="Access granted" role="pm" text="GitHub, Drive, Slack, meetings, lists">
 
 Once approved, you are added to everything for the groups you chose:
 
@@ -53,10 +52,16 @@ Once approved, you are added to everything for the groups you chose:
 
 The [Code of Conduct](../membership-agreement/project-charter.md#pc-18) applies everywhere.
 
-## 4. Gets oriented {#4-gets-oriented}
+</StepCard>
+
+<StepCard id="4-gets-oriented" title="Get oriented" role="org" who="Each participant" text="Repositories and how to contribute">
 
 Read [Technical orientation](technical-orientation.md): what Appia delivers, where the work lives and how to contribute.
 
 Before your first meeting, read the [ground rules](../getting-started.md#ground-rules): confidentiality, antitrust and taking part.
+
+</StepCard>
+
+</StepCards>
 
 **Help:** the [Appia team](https://appiafoundation.org/).
