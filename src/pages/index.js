@@ -117,7 +117,8 @@ function Intro() {
               Each organisation applies only the modules that fit its role, and evidence of conformity passes down the
               supply chain, so the same thing is not assessed twice.
             </p>
-            <Link to="/docs/discover/what-is-appia">More about Appia →</Link>
+            <Link to="/docs/discover/what-is-appia">More about Appia →</Link>{' '}·{' '}
+            <a href="https://appiafoundation.org/" target="_blank" rel="noopener noreferrer">appiafoundation.org</a>
           </div>
           <div className={styles.why}>
             <p className={styles.whyLabel}>Why join?</p>

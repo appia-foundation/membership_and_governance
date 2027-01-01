@@ -16,5 +16,5 @@ Points still to settle for the Governance and Membership site. They are kept her
 | 10 | Who arranges Non-Member Agreements and keeps signed copies | Appendix C | Programme team |
 | 12 | The core-specifications README links every specification to the `spec/05-management-system` branch; each specification has its own `spec/NN-…` branch (this site links to those). The README and roles file also list different editors for spec 04 | Task forces | Working Group Chairs |
 | 11 | Whether the registration form link (`/viewform`) opens for external users, and the Slack invite is still valid | After you join | Programme team |
-| 13 | Check the "Why join?" benefits and "What is Appia?" wording against appiafoundation.org, and whether to list current members rather than the founding members at launch | Discover Appia | Executive Director |
+| 13 | Check the "Why join?" benefits against appiafoundation.org | Discover Appia | Executive Director |
 | 14 | "Who can join" in the FAQ: confirm the answers on individuals and on taking part before joining | FAQ | Programme team |

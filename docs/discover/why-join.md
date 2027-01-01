@@ -15,7 +15,7 @@ Appia's specifications are **written by its members**, in groups open to all of 
 <Cards cols={2} items={[
   {icon: '✍️', title: 'Shape the specifications', text: 'Propose text, comment on drafts and vote on decisions in the Working Group and its task forces.', to: '/docs/governance/working-groups'},
   {icon: '👀', title: 'See the work as it happens', text: 'Access to the working drafts, repositories, shared drive, meetings and Slack, long before publication.', to: '/docs/onboarding/after-joining#3-gets-access'},
-  {icon: '🤝', title: 'Work with peers across the value chain', text: 'Providers, deployers, assessors and insurers from Europe, North America and Asia, working on the same problem.', to: '/docs/discover/what-is-appia#members'},
+  {icon: '🤝', title: 'Work with peers across the value chain', text: 'Providers, deployers, assessors and insurers from Europe, North America and Asia, working on the same problem.', to: 'https://appiafoundation.org/'},
   {icon: '🏷️', title: 'Recognition', text: 'Appia may list your organisation as a member, with your name and logo, following your branding guidelines.', to: '/docs/membership-agreement/project-charter#pc-13'},
   {icon: '🧭', title: 'A say in direction (Steering Members)', text: 'A seat on the Steering Committee, which governs the Project and gives final approval to its specifications.', to: '/docs/governance/overview#steering-committee'},
   {icon: '⚖️', title: 'A fair, open process', text: 'Consensus first, one vote per member, notice before decisions and a right to appeal procedural errors.', to: '/docs/governance/decision-making'},
