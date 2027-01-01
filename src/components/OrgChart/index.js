@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import {isPrivate, MembersOnlyBadge} from '@site/src/components/MembersOnly';
 import styles from './styles.module.css';
 
 // Appia organisational structure. Edit the items to change the chart.
@@ -19,7 +20,7 @@ const TASK_FORCES = [
   {n: '05', title: 'Management System', href: spec('05-management-system')},
   {n: '06', title: 'AI System Technical Requirements', href: spec('06-ai-system-technical-requirements')},
 ];
-const CONFORMITY = {title: 'Conformity Assessment', note: 'Task force · own repository', href: 'https://github.com/appia-foundation/TF-Conformity-Assessment'};
+const CONFORMITY = {title: 'Conformity Assessment', note: 'Task force', href: 'https://github.com/appia-foundation/TF-Conformity-Assessment'};
 
 const AD_HOC = [
   {title: 'EU AI Act Ad hoc group', note: 'with the Risk Management sub group', to: '/docs/governance/working-groups#ad-hoc-groups'},
@@ -32,6 +33,7 @@ function Node({item, kind, num}) {
       {num && <span className={styles.num}>{num}</span>}
       <span className={styles.ntitle}>{item.title}</span>
       {item.note && <span className={styles.nnote}>{item.note}</span>}
+      {item.href && isPrivate(item.href) && <span className={styles.lock}><MembersOnlyBadge /></span>}
     </>
   );
   const cls = `${styles.node} ${styles[kind]}`;

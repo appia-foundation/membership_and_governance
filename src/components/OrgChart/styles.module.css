@@ -65,3 +65,6 @@
   .branch { margin: 0; border-top: none; }
   .tfRow .node { flex: 1 1 calc(50% - 0.75rem); }
 }
+
+.lock { margin-top: 0.3rem; }
+.lock > span { margin-left: 0; }

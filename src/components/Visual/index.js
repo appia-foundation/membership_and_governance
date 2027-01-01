@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
+import {isPrivate, MembersOnlyBadge} from '@site/src/components/MembersOnly';
 import styles from './styles.module.css';
 
 // Reusable visual building blocks for the guide pages.
@@ -123,7 +124,7 @@ export function Cards({items, cols}) {
         const body = (
           <>
             {c.icon && <span className={styles.cicon} aria-hidden="true">{c.icon}</span>}
-            <span className={styles.ctitle}>{c.title}</span>
+            <span className={styles.ctitle}>{c.title}{c.to && isPrivate(c.to) && <MembersOnlyBadge />}</span>
             {c.text && <span className={styles.ctext}>{c.text}</span>}
             {c.points && <ul className={styles.cpoints}>{c.points.map((p) => <li key={p}>{p}</li>)}</ul>}
           </>

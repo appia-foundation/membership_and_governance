@@ -21,6 +21,8 @@ Your organisation is bound by the Working Group Charter, including its [IP terms
 
 ## Core Specification task forces {#task-forces}
 
+<MembersOnlyNote />
+
 The six Core Specifications are developed together in the [core-specifications](https://github.com/appia-foundation/core-specifications) repository and released together as **Core Specification v1.0**, once the Working Group and the Steering Committee approve them. Implementers can adopt them modularly. Each task force works on its specification's branch, led by its editors.
 
 | # | Specification (task force) | Reference tier |
