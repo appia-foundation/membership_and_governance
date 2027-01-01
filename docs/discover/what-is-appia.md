@@ -6,7 +6,7 @@ description: 'What the Appia Foundation is, the problem it solves, what it produ
 
 <Summary>
 
-The **Appia Foundation** writes open specifications that let organisations **show that their AI conforms** to international standards and regulatory expectations, in a way others can check and reuse. It was launched by the Linux Foundation in June 2026 and is hosted by its Joint Development Foundation.
+The **Appia Foundation** writes open specifications that let organisations **show that their AI conforms** to international standards and regulatory expectations, in a way others can check and reuse. It was launched in June 2026 and is a series of the Joint Development Foundation.
 
 </Summary>
 

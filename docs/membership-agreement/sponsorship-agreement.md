@@ -3,7 +3,7 @@ title: Project Sponsorship Agreement (pages 26–27)
 sidebar_label: 'Sponsorship Agreement · pp. 26–27'
 sidebar_position: 8
 toc_max_heading_level: 2
-description: 'The directed fund agreement between paying Appia members and the Linux Foundation: fees, invoicing, refunds and termination.'
+description: "The agreement for paying Appia members' fees to the Appia Fund: fees, invoicing, refunds and termination."
 ---
 
 <ActionBar action="sign" pages="pp. 26–27" to="p26-27">
@@ -12,16 +12,16 @@ Read page 26 and **sign page 27** (area ③).
 
 </ActionBar>
 
-Appia's funds are held in a **Linux Foundation Directed Fund**, the **Appia Fund**, applied as the Steering Committee directs. Each paying member signs this agreement **directly with the Linux Foundation**. Its signature block (PDF p. 27) is [signing area ③](what-you-sign.md#three-areas).
+Appia's funds are held in the **Appia Fund**, applied as the Steering Committee directs. Each paying member signs this agreement **for the Appia Fund**. Its signature block (PDF p. 27) is [signing area ③](what-you-sign.md#three-areas).
 
 ## §1 Membership {#sa-1}
 
 <details>
-<summary><span class="clause-ref">SA §1</span>Linux Foundation membership is a prerequisite</summary>
+<summary><span class="clause-ref">SA §1</span>Foundation membership is a prerequisite</summary>
 
 <span class="label">In plain terms</span>
 
-Financial support is given as a member of the Linux Foundation. Linux Foundation membership is required to take part in this agreement.
+Financial support is given as a member of Appia's host foundation. This Foundation membership is required to take part in this agreement.
 
 <span class="label">What it means for you</span>
 
@@ -39,7 +39,7 @@ The Project Charter requires it for Steering and General Members ([PC §4](proje
 - An annual Participation Fee for your level, **due within 30 days** of signing and of each anniversary.
 - Signed **before the 15th**: invoiced as if active from the 1st of that month. **On or after the 15th**: from the 1st of the next month.
 - Fees are **irrevocable, non-refundable and in US dollars**.
-- The Linux Foundation may refuse the agreement if you owe it, or another LF project, money.
+- The agreement may be refused if you owe money to the Appia Fund or its host foundation.
 - At the first anniversary, unless cancelled at least 30 days before the second anniversary, a pro-rated **stub period** to the end of that calendar year is invoiced. Renewal is then by calendar year.
 
 </details>
@@ -51,7 +51,7 @@ The Project Charter requires it for Steering and General Members ([PC §4](proje
 
 <span class="label">In plain terms</span>
 
-It ends automatically when your Appia membership ends. The Linux Foundation may also end it if the Project stops, you materially breach the charters or policies, the Steering Committee asks, you stop being an Appia or Linux Foundation member, or law prevents it. **No refunds** for any reason.
+It ends automatically when your Appia membership ends. It may also be ended if the Project stops, you materially breach the charters or policies, the Steering Committee asks, you stop being an Appia member or lose Foundation membership, or law prevents it. **No refunds** for any reason.
 
 </details>
 
@@ -62,7 +62,7 @@ It ends automatically when your Appia membership ends. The Linux Foundation may 
 
 <span class="label">In plain terms</span>
 
-The Linux Foundation applies fees as the Steering Committee directs, consistent with its tax-exempt status, and keeps custody of and final authority over the fund. A general and administrative fee covers finance, accounting and operations: **9%** of the first US$1,000,000 of annual gross receipts and **6%** above that.
+Fees are applied as the Steering Committee directs, consistent with the fund's tax-exempt status; the fund administrator keeps custody of the fund. A general and administrative fee covers finance, accounting and operations: **9%** of the first US$1,000,000 of annual gross receipts and **6%** above that.
 
 </details>
 

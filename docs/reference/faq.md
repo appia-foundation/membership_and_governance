@@ -12,7 +12,7 @@ Questions in the order people usually ask them, from first look to after you joi
 <details>
 <summary>What is Appia?</summary>
 
-An open foundation, launched by the Linux Foundation in June 2026, that writes specifications for showing AI conforms to international standards and regulatory expectations. [What is Appia?](../discover/what-is-appia.md)
+An open foundation, launched in June 2026, that writes specifications for showing AI conforms to international standards and regulatory expectations. [What is Appia?](../discover/what-is-appia.md)
 
 </details>
 
@@ -56,7 +56,7 @@ A Working Group can invite a non-member to give feedback or take part, under the
 <details>
 <summary>What does it cost?</summary>
 
-Steering US$50,000, General US$25,000, Contributor US$1,000 a year, plus Linux Foundation membership for Steering and General. [Levels and fees](../onboarding/membership-levels.md)
+Steering US$50,000, General US$25,000, Contributor US$1,000 a year, plus Foundation membership for Steering and General. [Levels and fees](../onboarding/membership-levels.md)
 
 </details>
 
@@ -70,7 +70,7 @@ Steering if you want a say in Appia's direction, General to work and vote on eve
 <details>
 <summary>Who is our counterparty?</summary>
 
-*Joint Development Foundation Projects, LLC, APPIA Series* for membership; the Linux Foundation for fees. [Membership Agreement](../membership-agreement/membership-agreement-form.md)
+*Joint Development Foundation Projects, LLC, APPIA Series* for membership; the Appia Fund for fees. [Membership Agreement](../membership-agreement/membership-agreement-form.md)
 
 </details>
 
@@ -121,7 +121,7 @@ Three areas: ① membership level and ② the Member signature block, with the f
 <details>
 <summary>Who signs for Appia?</summary>
 
-The Appia Chair countersigns the Membership Agreement; the Linux Foundation countersigns the Sponsorship Agreement. [How signing works](../membership-agreement/index.md#how-signing-works)
+The Appia Chair countersigns the Membership Agreement; the Sponsorship Agreement is countersigned for the Appia Fund. [How signing works](../membership-agreement/index.md#how-signing-works)
 
 </details>
 

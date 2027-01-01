@@ -6,7 +6,7 @@ Points still to settle for the Governance and Membership site. They are kept her
 | --- | --- | --- | --- |
 | 1 | Contact address(es) for joining, the agreement, invoices and onboarding | Throughout | Programme team |
 | 2 | Link to the list of approved member domains, and who adds a new member's domain | After you join | Programme team |
-| 3 | How the Contributor fee (US$1,000) is collected, given PC §4 ties the Sponsorship Agreement and LF membership to Steering and General | Levels and fees | Programme team with LF |
+| 3 | How the Contributor fee (US$1,000) is collected, given PC §4 ties the Sponsorship Agreement and Foundation membership to Steering and General | Levels and fees | Programme team with LF |
 | 4 | Which Working Groups are designated for Contributor Members | Levels and fees | Steering Committee |
 | 5 | How the Steering Committee approves new members in practice (PC §3) | PC §3 | Chair |
 | 6 | How and when patent declarations are collected under the Common Patent Policy | Patents | Working Group Chair with JDF |

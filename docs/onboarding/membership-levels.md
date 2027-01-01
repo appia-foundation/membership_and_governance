@@ -15,7 +15,7 @@ Three levels. They differ in Steering Committee participation, voting and fees; 
   {icon: '🌱', title: 'Contributor · US$1,000', text: 'You want to take part in selected Working Groups, for example as a smaller organisation, without voting on Supermajority decisions.'},
 ]} />
 
-Steering and General Members also need a Linux Foundation membership. Not sure? Ask the [Appia team](https://appiafoundation.org/) before you apply.
+Steering and General Members also need a [Foundation membership](../reference/glossary.md), which can be added in the same application. Not sure? Ask the [Appia team](https://appiafoundation.org/) before you apply.
 
 ## Full comparison
 
@@ -24,7 +24,7 @@ Rights: [Project Charter §5](../membership-agreement/project-charter.md#pc-5). 
 | | Steering | General | Contributor |
 | --- | :---: | :---: | :---: |
 | **Appia annual fee** | **US$50,000** | **US$25,000** | **US$1,000** |
-| Linux Foundation membership | Required | Required | — |
+| Foundation membership | Required | Required | — |
 | Steering Committee seat (one designated participant) | ✅ | — | — |
 | Appeal procedural errors to the Chair | ✅ | — | — |
 | Take part in every Working Group | ✅ | ✅ | Only those designated by the Steering Committee |

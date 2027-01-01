@@ -4,8 +4,8 @@
 
 export const ACTORS = {
   org: {label: 'Joining organisation'},
-  pm: {label: 'Appia PM (Linux Foundation)'},
-  mo: {label: 'Linux Foundation (DocuSign)'},
+  pm: {label: 'Appia PM'},
+  mo: {label: 'Appia (DocuSign)'},
   chair: {label: 'Appia Chair'},
 };
 
@@ -48,10 +48,10 @@ export const STEPS = [
     actor: 'org',
     summary: 'Submit your intent to join at join.appiafoundation.org.',
     todo: [
-      'Open "Start your journey" and complete the Appia application (LFX Member Enrollment).',
+      'Open "Start your journey" and complete the Appia application.',
       'Confirm your organisation\'s legal details and choose Steering, General or Contributor.',
       'Name three contacts: the Authorised Signatory, the Primary Contact and the Billing Contact. One person can hold several roles; each needs a corporate email address.',
-      'Steering and General: a Linux Foundation membership is required. It can be added in the same application if you do not already hold one.',
+      'Steering and General: a Foundation membership is required. It can be added in the same application if you do not already hold one.',
     ],
     links: [
       {label: 'Start your journey', to: LINKS.startJourney},
@@ -64,7 +64,7 @@ export const STEPS = [
     actor: 'pm',
     summary: 'The Appia PM validates the application.',
     todo: [
-      'The application is checked: legal entity, level, authorised signatory, contacts and, where needed, Linux Foundation membership.',
+      'The application is checked: legal entity, level, authorised signatory, contacts and, where needed, Foundation membership.',
       'Once validated, the agreement is issued for signature.',
     ],
     links: [],
@@ -76,7 +76,7 @@ export const STEPS = [
     summary: 'The envelope goes to your Authorised Signatory.',
     todo: [
       'The Membership Agreement is sent by DocuSign to the Authorised Signatory named in the application. Look out for it, including in spam.',
-      'The Project Sponsorship Agreement (and Linux Foundation membership, if needed) is included.',
+      'The Project Sponsorship Agreement (and Foundation membership, if needed) is included.',
       'Need a different signatory? Ask before the agreement is countersigned.',
     ],
     links: [{label: 'Page-by-page walkthrough', to: `${MA}/what-you-sign`}],
@@ -103,7 +103,7 @@ export const STEPS = [
     summary: 'The Appia Chair signs for the Project.',
     todo: [
       'DocuSign routes the Membership Agreement to the Appia Chair (the Vice Chair during the Chair\'s absence), who countersigns for Joint Development Foundation Projects, LLC, APPIA Series.',
-      'The Linux Foundation countersigns the Sponsorship Agreement.',
+      'The Sponsorship Agreement is countersigned for the Appia Fund.',
       'Your membership takes effect on countersignature.',
     ],
     links: [{label: 'Term and withdrawal', to: `${MA}/membership-agreement-form#ma-2`}],
@@ -114,8 +114,8 @@ export const STEPS = [
     actor: 'mo',
     summary: 'Your membership record is created and your Billing Contact is invoiced.',
     todo: [
-      'A notification goes to the Linux Foundation and the Appia PM.',
-      'The Billing Contact receives the invoice; the fee is due within 30 days. If you need a purchase order, the Linux Foundation coordinates it before invoicing.',
+      'The Appia PM is notified.',
+      'The Billing Contact receives the invoice; the fee is due within 30 days. If you need a purchase order, the Appia team coordinates it before invoicing.',
     ],
     links: [{label: 'Fees and invoicing', to: `${MA}/sponsorship-agreement#sa-2`}],
   },
