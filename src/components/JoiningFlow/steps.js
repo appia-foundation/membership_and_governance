@@ -4,8 +4,8 @@
 
 export const ACTORS = {
   org: {label: 'Joining organisation'},
-  pm: {label: 'Appia PM (Linux Foundation)'},
-  mo: {label: 'Linux Foundation (DocuSign)'},
+  pm: {label: 'Appia PM'},
+  mo: {label: 'Appia (DocuSign)'},
   chair: {label: 'Appia Chair'},
 };
 
@@ -114,8 +114,8 @@ export const STEPS = [
     actor: 'mo',
     summary: 'Your membership record is created and your Billing Contact is invoiced.',
     todo: [
-      'A notification goes to the Linux Foundation and the Appia PM.',
-      'The Billing Contact receives the invoice; the fee is due within 30 days. If you need a purchase order, the Linux Foundation coordinates it before invoicing.',
+      'The Appia PM is notified.',
+      'The Billing Contact receives the invoice; the fee is due within 30 days. If you need a purchase order, the Appia team coordinates it before invoicing.',
     ],
     links: [{label: 'Fees and invoicing', to: `${MA}/sponsorship-agreement#sa-2`}],
   },

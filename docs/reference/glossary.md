@@ -8,7 +8,7 @@ description: 'Defined terms and abbreviations.'
 | --- | --- | --- |
 | **Active Voting Member** | A Steering or General Member that took part in a meeting, vote or consensus decision, or proposed a Contribution, in the last 3 months | [PC §22.1](../membership-agreement/project-charter.md#pc-22) |
 | **Affiliate** | An entity that controls, is controlled by, or is under common control with a member (more than 50%) | [PC §22.2, §22.6](../membership-agreement/project-charter.md#pc-22) |
-| **Appia PM** | The Linux Foundation programme manager for Appia, who validates applications and runs onboarding | [How joining and signing work](../onboarding/joining.md) |
+| **Appia PM** | The Appia programme manager, who validates applications and runs onboarding | [How joining and signing work](../onboarding/joining.md) |
 | **Approval** | A decision by Consensus or, failing that, Supermajority Vote | [PC §6.4, §22.3](../membership-agreement/project-charter.md#pc-6) |
 | **Approved member domain** | An email domain registered to a member organisation; needed to register for access | [After you join](../onboarding/after-joining.md#approved-domains) |
 | **Authorised Signatory** | The person named in the application who signs for your organisation | [Have ready](../onboarding/joining.md#have-ready) |

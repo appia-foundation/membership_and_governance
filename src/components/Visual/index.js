@@ -21,8 +21,8 @@ export function progressHue(i, n) {
  */
 export const ROLES = {
   org: {label: 'Joining organisation', color: '#6f6ac1'},
-  pm: {label: 'Appia PM (Linux Foundation)', color: '#265f5a'},
-  lf: {label: 'Linux Foundation (DocuSign)', color: '#203d6d'},
+  pm: {label: 'Appia PM', color: '#265f5a'},
+  lf: {label: 'Appia (DocuSign)', color: '#203d6d'},
   chair: {label: 'Appia Chair', color: '#915cc1'},
   sc: {label: 'Steering Committee', color: '#993d63'},
   twg: {label: 'Working Group', color: '#275f7d'},
