@@ -61,7 +61,7 @@ It makes your organisation, and its Affiliates, a member. It binds you to the Pr
 | --- | --- |
 | **① Membership Level** | Steering Member, General Member or Contributor Member |
 | **② Signature, Print Name, Title** | A person **authorised to bind your organisation** |
-| Company Name | Full legal entity name, as on your Linux Foundation membership |
+| Company Name | Full legal entity name, as on your Foundation membership |
 | Email | The signatory's business email |
 | **Address** | **Full postal address**: street, town or city, postcode and country. A region or country alone is not accepted. |
 | Date | Date of signature |
@@ -155,12 +155,12 @@ None. Appia's Working Group uses International Mode, which does not use this for
 
 <StepRow label="What it is">
 
-An agreement with **the Linux Foundation** for your annual fee to the Appia Fund.
+The agreement for your annual fee to the **Appia Fund**.
 
 </StepRow>
 <StepRow label="What it does">
 
-It commits your annual fee for your [level](../onboarding/membership-levels.md), on the [payment terms](sponsorship-agreement.md#sa-2) in the agreement. The Linux Foundation countersigns.
+It commits your annual fee for your [level](../onboarding/membership-levels.md), on the [payment terms](sponsorship-agreement.md#sa-2) in the agreement. It is then countersigned for the Appia Fund.
 
 </StepRow>
 <StepRow label="Your action">
@@ -181,7 +181,7 @@ Read page 26. On page 27 complete:
 
 <StepRow label="What happens">
 
-The **Appia Chair** countersigns the Membership Agreement for the Project, and **the Linux Foundation** countersigns the Sponsorship Agreement. Your membership takes effect on countersignature ([MA §2](membership-agreement-form.md#ma-2)).
+The **Appia Chair** countersigns the Membership Agreement for the Project, and the Sponsorship Agreement is countersigned for the **Appia Fund**. Your membership takes effect on countersignature ([MA §2](membership-agreement-form.md#ma-2)).
 
 </StepRow>
 <StepRow label="Your action">
@@ -198,7 +198,7 @@ None. Watch for the welcome email and start [onboarding](../onboarding/after-joi
 
 - [ ] The membership level matches your internal approval and budget, and is the same on pages 2 and 27.
 - [ ] The signatory can bind the organisation and its Affiliates.
-- [ ] The legal entity name matches your Linux Foundation membership.
+- [ ] The legal entity name matches your Foundation membership.
 - [ ] The **full postal address** is entered, not just a region or country.
 - [ ] All **three areas** are complete.
 - [ ] Legal and IP teams have reviewed the [IP terms](intellectual-property.md).

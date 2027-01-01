@@ -82,7 +82,7 @@ In practice, the Appia PM validates your application and the Appia Chair counter
 
 <span class="label">In plain terms</span>
 
-Sponsorship at the Steering and General levels requires (1) a separate **Linux Foundation membership** and (2) execution of the **Project Sponsorship Agreement** with the Linux Foundation. Fees may change for later terms on at least **90 days' notice** before the current term ends. The "No Sponsorship Fees" and "Alternative Funding" options are <span class="not-selected">not selected</span>.
+Sponsorship at the Steering and General levels requires (1) a separate **Foundation membership** and (2) execution of the **Project Sponsorship Agreement** for the Appia Fund. Fees may change for later terms on at least **90 days' notice** before the current term ends. The "No Sponsorship Fees" and "Alternative Funding" options are <span class="not-selected">not selected</span>.
 
 <span class="label">What it means for you</span>
 

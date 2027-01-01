@@ -20,7 +20,8 @@ description: 'Defined terms and abbreviations.'
 | **International Mode** | The patent option using the ITU-T/ITU-R/ISO/IEC Common Patent Policy | [Appendix B](../membership-agreement/working-group-charters.md#b-patent-2) |
 | **JDF** | Joint Development Foundation; Appia is a series of JDF Projects, LLC | [Governance overview](../governance/overview.md#legal-framework) |
 | **Join** | Becoming bound by a Working Group Charter by contributing or joining its member list | [PC §22.9](../membership-agreement/project-charter.md#pc-22) |
-| **LF** | The Linux Foundation, which manages the Appia Fund | [Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md) |
+| **Appia Fund** | The fund that holds members' fees, applied as the Steering Committee directs | [Sponsorship Agreement](../membership-agreement/sponsorship-agreement.md) |
+| **Foundation membership** | A membership of Appia's host foundation, needed by Steering and General Members alongside Appia membership; it can be added in the same application | [PC §4](../membership-agreement/project-charter.md#pc-4) |
 | **Supermajority Vote** | At least 75% of all Active Voting Members, one vote per member | [PC §22.15](../membership-agreement/project-charter.md#pc-22) |
 | **Working Group Approved Deliverable** | A Draft the Working Group has approved as meeting its scope objectives | [Appendix A §4](../membership-agreement/working-group-charters.md#a-4) |
 | **Working Group Participant** | A member that has Joined a Working Group | [PC §22.17](../membership-agreement/project-charter.md#pc-22) |

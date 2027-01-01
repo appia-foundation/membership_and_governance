@@ -20,7 +20,7 @@ You submit your intent to join at [join.appiafoundation.org](https://join.appiaf
 | Primary Contact | Receives official notices |
 | Billing Contact | Receives invoices; say if you need a purchase order |
 | Legal and IP review | Complete before you apply. [The agreement](../membership-agreement/index.md) · [IP](../membership-agreement/intellectual-property.md) |
-| Linux Foundation membership (Steering, General) | Prerequisite; can be added in the same application if you do not hold it |
+| Foundation membership (Steering, General) | Prerequisite; can be added in the same application if you do not hold it |
 | For onboarding | The people who will take part, with work email addresses and GitHub usernames; Steering Committee designee (Steering) |
 
 One person can hold several roles. Each contact needs a corporate email address.
@@ -35,7 +35,7 @@ Signing is steps 4 to 7. Your signatory completes [three areas](../membership-ag
 
 :::tip Avoid delays
 - Send questions, not redlines: the agreement is [signed as is](../membership-agreement/index.md#signed-as-is).
-- Use the same legal entity as your Linux Foundation membership, and the full postal address.
+- Use the same legal entity as your Foundation membership, and the full postal address.
 - Allow for the first-year stub invoice in purchase orders ([Sponsorship §2](../membership-agreement/sponsorship-agreement.md#sa-2)).
 - Tell us before countersignature if your signatory changes.
 :::

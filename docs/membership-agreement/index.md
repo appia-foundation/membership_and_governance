@@ -23,7 +23,7 @@ Every organisation joins Appia by signing the **Appia Membership Agreement Packa
 | [Working Group Charter and Appendices A–B](working-group-charters.md) | Scope, governance, deliverable process and IP terms of the Architecture and Foundational Specifications Working Group | Members that Join the Working Group | By contributing or joining its member list | 10–20 |
 | [Appendix C](appendix-c-non-member.md) | Participation by non-members | Non-members | Signed by the non-member | 21 |
 | [Appendix D](working-group-charters.md#appendix-d) | Patent Claim Exclusion Notice Form | Not used: the Working Group uses International Mode | — | 22–25 |
-| [Project Sponsorship Agreement](sponsorship-agreement.md) | Fees to the Linux Foundation's Appia Fund | Members that pay a fee | ✍️ **Signed** (area 3) | 26–27 |
+| [Project Sponsorship Agreement](sponsorship-agreement.md) | Fees to the Appia Fund | Members that pay a fee | ✍️ **Signed** (area 3) | 26–27 |
 
 ### Order of precedence {#order-of-precedence}
 

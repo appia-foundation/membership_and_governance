@@ -6,7 +6,7 @@ description: 'The member journey in three stages: before you join, joining and o
 
 <Summary>
 
-Appia develops an internationally aligned framework of **AI conformity specifications** grounded in international standards. Legally it is *Joint Development Foundation Projects, LLC, APPIA Series*; the Linux Foundation hosts it and holds its funds. This guide takes your organisation from first look to active member in **three stages**.
+Appia develops an internationally aligned framework of **AI conformity specifications** grounded in international standards. Legally it is *Joint Development Foundation Projects, LLC, APPIA Series*. This guide takes your organisation from first look to active member in **three stages**.
 
 </Summary>
 

@@ -78,7 +78,7 @@ export function SignAreas({compact}) {
   const areas = [
     {n: 1, title: 'Membership Level', where: 'Membership Agreement · Page 1 (PDF p. 2)', who: 'Every member', text: 'Steering Member, General Member or Contributor Member.'},
     {n: 2, title: 'Member signature block', where: 'Membership Agreement · Page 1 (PDF p. 2)', who: 'Every member', text: 'Signature, name, title, company, email and the **full postal address**: street, town or city, postcode and country. A region or country alone is not accepted.'},
-    {n: 3, title: 'Sponsorship Agreement signature', where: 'Sponsorship Agreement · Page 2 (PDF p. 27)', who: 'Every member that pays a fee', text: 'Sponsoring organisation, sponsorship level and signature. The Linux Foundation countersigns.'},
+    {n: 3, title: 'Sponsorship Agreement signature', where: 'Sponsorship Agreement · Page 2 (PDF p. 27)', who: 'Every member that pays a fee', text: 'Sponsoring organisation, sponsorship level and signature. Countersigned for the Appia Fund.'},
   ];
   const md = (t) => t.split('**').map((x, i) => (i % 2 ? <strong key={i}>{x}</strong> : x));
   return (
