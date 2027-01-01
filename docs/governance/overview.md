@@ -38,7 +38,7 @@ Acts as Series Manager: leads the Steering Committee, organises meetings and vot
 
 ## Leadership {#leadership}
 
-Appia's roles, and how they work together, are set out in the [Governance and Process guidelines](https://appia-foundation.github.io/governance_and_process_guidelines/docs/roles). TO CONFIRM whether to name the Chair, Vice Chair and Working Group Chairs here.
+Appia's roles, and how they work together, are set out in the [Governance and Process guidelines](https://appia-foundation.github.io/governance_and_process_guidelines/docs/roles).
 
 ## Legal framework {#legal-framework}
 

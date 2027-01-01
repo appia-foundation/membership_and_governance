@@ -312,3 +312,39 @@
 .stageCardTitle { flex: 1; font-weight: 600; font-size: 0.9rem; line-height: 1.3; }
 .stageCard .cta { flex-basis: 100%; padding-top: 0; font-size: 0.8rem; }
 @media (max-width: 996px) { .stageGrid { grid-template-columns: 1fr; } }
+
+/* "What is Appia?" and "Why join?" */
+.intro { margin-top: -2rem; position: relative; z-index: 2; }
+.introGrid {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 0;
+  border-radius: 14px; overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 10px 30px rgba(0, 25, 66, 0.1);
+}
+.introText { padding: 1.5rem 1.75rem; }
+.introText h2 { margin-bottom: 0.6rem; font-size: 1.4rem; }
+.introText p { font-size: 0.95rem; line-height: 1.6; margin-bottom: 0.7rem; }
+.why {
+  padding: 1.5rem 1.5rem; display: flex; flex-direction: column; gap: 0.75rem;
+  background: color-mix(in srgb, var(--appia-cyan) 8%, var(--ifm-background-surface-color));
+  border-left: 1px solid var(--ifm-color-emphasis-200);
+}
+.whyLabel { margin: 0; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ifm-color-emphasis-600); }
+.whyItem { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.9rem; line-height: 1.45; }
+.whyIcon { font-size: 1.2rem; line-height: 1.2; }
+@media (max-width: 900px) {
+  .introGrid { grid-template-columns: 1fr; }
+  .why { border-left: none; border-top: 1px solid var(--ifm-color-emphasis-200); }
+}
+
+/* Common questions */
+.faq { display: grid; gap: 0.5rem; margin-top: 1rem; }
+.faqItem {
+  border: 1px solid var(--ifm-color-emphasis-200); border-radius: 10px;
+  padding: 0.7rem 1rem; background: var(--ifm-background-surface-color);
+}
+.faqItem summary { cursor: pointer; font-weight: 600; }
+.faqItem[open] summary { color: var(--ifm-color-primary); }
+.faqItem p { margin: 0.5rem 0 0.1rem; font-size: 0.92rem; color: var(--ifm-color-emphasis-800); }
+.faqMore { margin-top: 0.75rem; font-weight: 600; }

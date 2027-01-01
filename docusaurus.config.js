@@ -80,6 +80,7 @@ const config = {
         logo: {alt: 'Appia Governance and Membership home', src: LOGO_WHITE},
         title: 'Governance and Membership',
         items: [
+          {to: '/docs/discover/what-is-appia', label: 'About Appia', position: 'left', activeBaseRegex: '/docs/discover/'},
           {to: '/docs/onboarding/membership-levels', label: 'Before you join', position: 'left', activeBaseRegex: '/docs/(onboarding/membership-levels|membership-agreement/?$|membership-agreement/intellectual-property)'},
           {to: '/docs/onboarding/joining', label: 'Joining', position: 'left', activeBaseRegex: '/docs/(onboarding/joining|membership-agreement/(what-you-sign|membership-agreement-form|project-charter|working-group-charters|sponsorship-agreement|appendix-c))'},
           {to: '/docs/onboarding/after-joining', label: 'Onboarding', position: 'left', activeBaseRegex: '/docs/onboarding/(after-joining|technical-orientation)'},
@@ -105,6 +106,8 @@ const config = {
           {
             title: 'Membership',
             items: [
+              {label: 'What is Appia?', to: '/docs/discover/what-is-appia'},
+              {label: 'Why join?', to: '/docs/discover/why-join'},
               {label: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
               {label: 'The Membership Agreement', to: '/docs/membership-agreement'},
               {label: 'How joining and signing work', to: '/docs/onboarding/joining'},

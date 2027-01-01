@@ -71,7 +71,7 @@ The Project became effective when two Steering Committee members executed the Me
 
 <span class="label">What it means for you</span>
 
-In practice the Appia PM validates your application and the Chair countersigns. TO CONFIRM that this is the approval mechanism.
+In practice, the Appia PM validates your application and the Appia Chair countersigns the agreement.
 
 </details>
 

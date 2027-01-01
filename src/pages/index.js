@@ -11,53 +11,26 @@ import {LINKS} from '@site/src/components/JoiningFlow/steps';
 import {progressHue} from '@site/src/components/Visual';
 import styles from './index.module.css';
 
-const ABOUT = [
-  {label: 'What it is', text: 'One place that explains how Appia is governed and what a member organisation signs, in plain language, with clause references.'},
-  {label: 'Who it is for', text: 'Prospective and current members: technical leads, legal and IP reviewers, programme managers and authorised signatories.'},
-  {label: 'How to use it', text: 'Follow the three stages: before you join, joining, onboarding. Every summary links to the clause it explains.'},
-  {label: 'What governs', text: 'The Appia Membership Agreement Package (JDF v6.0, APPIA 1.0, 2 April 2026). This guide explains it and does not replace it.'},
-  {
-    label: 'Leadership',
-    text: (
-      <>
-        The <Link to="/docs/governance/overview#chair">Appia Chair</Link> leads the Steering Committee and countersigns for the Project. <Link to="/docs/governance/overview#leadership">Roles</Link>
-      </>
-    ),
-  },
+// "Why join?" in brief. The full page is docs/discover/why-join.md.
+const WHY = [
+  {icon: '✍️', title: 'Shape the specifications', text: 'Members write the specifications, in groups open to all of them.'},
+  {icon: '👀', title: 'See the work as it happens', text: 'Working drafts, meetings and discussions, long before publication.'},
+  {icon: '🤝', title: 'Work with peers', text: 'Providers, deployers, assessors and insurers across the AI value chain.'},
 ];
 
-// The three stages of the member journey, coloured red → amber → green like every process on the site.
+// The questions newcomers ask first. Answers are kept short; each links to the detail.
+const TOP_FAQ = [
+  {q: 'Who can join?', a: 'Organisations with a direct and material interest in the work. Membership covers your affiliates, and any number of your people can take part.', to: '/docs/reference/faq#about-appia'},
+  {q: 'Do we need to build AI to join?', a: 'No. Appia is for the whole AI value chain: providers, integrators, component suppliers, deployers, assessment bodies and insurers.', to: '/docs/discover/what-is-appia#who-it-is-for'},
+  {q: 'What does it cost?', a: 'US$50,000 a year for Steering, US$25,000 for General and US$1,000 for Contributor members.', to: '/docs/onboarding/membership-levels#which-level'},
+  {q: 'Can our legal team change the agreement?', a: 'No. Every member signs the same agreement, as is. Questions are always welcome.', to: '/docs/membership-agreement#signed-as-is'},
+  {q: 'How long does joining take?', a: 'It depends mostly on your own legal review and internal approval, so start that early.', to: '/docs/onboarding/joining#have-ready'},
+];
+
 const JOURNEY = [
-  {n: 1, hue: 32, stage: 'Before you join', title: 'Understand the agreement', text: 'Levels, the agreement and IP. Signed as is: no redlines', to: '/docs/membership-agreement'},
+  {n: 1, hue: 32, stage: 'Before you join', title: 'Explore Appia and the agreement', text: 'What Appia is, why join, levels and the agreement', to: '/docs/discover/what-is-appia'},
   {n: 2, hue: 172, stage: 'Joining', title: 'Start your journey: apply and sign', text: 'Apply online, then DocuSign', to: LINKS.startJourney},
   {n: 3, hue: 214, stage: 'Onboarding', title: 'Onboard into Appia', text: 'Registration on an approved member domain', to: '/docs/onboarding/after-joining'},
-];
-
-// "Where are you?" — situations grouped by stage.
-const STAGE_SITUATIONS = [
-  {n: 1, hue: 32, stage: 'Before you join', items: [
-    {icon: '⭐', title: 'We are comparing levels', cta: 'Levels and fees', to: '/docs/onboarding/membership-levels'},
-    {icon: '⚖️', title: 'Our legal team is reviewing the agreement', cta: 'The Membership Agreement', to: '/docs/membership-agreement'},
-    {icon: '©️', title: 'We plan to contribute specification text', cta: 'Intellectual property', to: '/docs/membership-agreement/intellectual-property'},
-  ]},
-  {n: 2, hue: 172, stage: 'Joining', items: [
-    {icon: '📝', title: 'We are ready to apply', cta: 'How joining and signing work', to: '/docs/onboarding/joining'},
-    {icon: '✍️', title: 'We are ready to sign', cta: 'Page-by-page walkthrough', to: '/docs/membership-agreement/what-you-sign'},
-    {icon: '🔎', title: 'We need a clause explained', cta: 'The agreement in detail', to: '/docs/membership-agreement/membership-agreement-form'},
-  ]},
-  {n: 3, hue: 214, stage: 'Onboarding', items: [
-    {icon: '🚀', title: 'We have just joined', cta: 'Get your people set up', to: '/docs/onboarding/after-joining'},
-    {icon: '🧑‍💻', title: 'Our experts are getting started', cta: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
-    {icon: '🔁', title: 'We want to change level or leave', cta: 'Change of level and withdrawal', to: '/docs/membership-agreement/project-charter#pc-11'},
-  ]},
-];
-
-const SECTIONS = [
-  {kicker: 'Governance', title: 'How Appia is organised', description: 'The Steering Committee, the Chair and the structure.', to: '/docs/governance/overview'},
-  {kicker: 'Governance', title: 'Working Groups and task forces', description: 'The Working Group, the six Core Specification task forces and Conformity Assessment.', to: '/docs/governance/working-groups'},
-  {kicker: 'Governance', title: 'Decision making', description: 'Consensus first, Supermajority when needed, notice periods, appeals and the path from draft to Final Deliverable.', to: '/docs/governance/decision-making'},
-  {kicker: 'Reference', title: 'FAQ', description: 'Short answers before you join, while you join and after you join.', to: '/docs/reference/faq'},
-  {kicker: 'Reference', title: 'Glossary', description: 'Defined terms from the agreement.', to: '/docs/reference/glossary'},
 ];
 
 function Hero() {
@@ -65,13 +38,13 @@ function Hero() {
     <header className={styles.hero}>
       <div className={styles.heroGlow} aria-hidden="true" />
       <div className="container">
-        <p className={styles.eyebrow}>Appia · Joint Development Foundation Projects, LLC, APPIA Series</p>
+        <p className={styles.eyebrow}>Appia Foundation · hosted by the Linux Foundation</p>
         <Heading as="h1" className={styles.title}>
           Governance and Membership
         </Heading>
         <p className={styles.subtitle}>
-          How Appia is governed, what your organisation agrees to when it joins, and how your
-          people get started. Written for technical, legal and programme teams.
+          Appia writes open specifications that let organisations show their AI conforms to
+          international standards. This guide takes your organisation from first look to active member.
         </p>
         <div className={styles.journey}>
           {JOURNEY.map((j) => (
@@ -91,17 +64,34 @@ function Hero() {
   );
 }
 
-function About() {
+function Intro() {
   return (
-    <section id="about" className={styles.about}>
+    <section id="about" className={styles.intro}>
       <div className="container">
-        <div className={styles.aboutGrid}>
-          {ABOUT.map((item) => (
-            <div key={item.label} className={styles.aboutItem}>
-              <span className={styles.aboutLabel}>{item.label}</span>
-              <p>{item.text}</p>
-            </div>
-          ))}
+        <div className={styles.introGrid}>
+          <div className={styles.introText}>
+            <Heading as="h2">What is Appia?</Heading>
+            <p>
+              International standards and laws say what trustworthy AI should look like, but not how to show that a
+              particular system meets them. Appia is the <strong>connecting layer</strong>: open, modular specifications
+              that turn those standards into criteria an organisation can be assessed against.
+            </p>
+            <p>
+              Each organisation applies only the modules that fit its role, and evidence of conformity passes down the
+              supply chain, so the same thing is not assessed twice.
+            </p>
+            <Link to="/docs/discover/what-is-appia">More about Appia →</Link>
+          </div>
+          <div className={styles.why}>
+            <p className={styles.whyLabel}>Why join?</p>
+            {WHY.map((w) => (
+              <div key={w.title} className={styles.whyItem}>
+                <span className={styles.whyIcon} aria-hidden="true">{w.icon}</span>
+                <span><strong>{w.title}</strong><br />{w.text}</span>
+              </div>
+            ))}
+            <Link to="/docs/discover/why-join">What membership gives you →</Link>
+          </div>
         </div>
       </div>
     </section>
@@ -142,58 +132,31 @@ function Ready() {
   );
 }
 
-function Situations() {
+function TopQuestions() {
   return (
-    <section id="where-are-you" className={styles.situations}>
+    <section id="questions" className={styles.sections}>
       <div className="container">
-        <Heading as="h2">Where are you?</Heading>
-        <p className={styles.lede}>Pick the situation you are in. Each page says what applies, what to do and where the detail is.</p>
-        <div className={styles.stageGrid}>
-          {STAGE_SITUATIONS.map((st) => (
-            <div key={st.n} className={styles.stageCol} style={{'--h': st.hue}}>
-              <p className={styles.stageHead}><span className={styles.stageNum}>{st.n}</span>{st.stage}</p>
-              {st.items.map((item) => (
-                <Link key={item.title} className={styles.stageCard} to={item.to}>
-                  <span className={styles.icon} aria-hidden="true">{item.icon}</span>
-                  <span className={styles.stageCardTitle}>{item.title}</span>
-                  <span className={styles.cta}>{item.cta} →</span>
-                </Link>
-              ))}
-            </div>
+        <Heading as="h2">Common questions</Heading>
+        <div className={styles.faq}>
+          {TOP_FAQ.map((f) => (
+            <details key={f.q} className={styles.faqItem}>
+              <summary>{f.q}</summary>
+              <p>{f.a} <Link to={f.to}>More →</Link></p>
+            </details>
           ))}
         </div>
+        <p className={styles.faqMore}><Link to="/docs/reference/faq">All questions →</Link></p>
       </div>
     </section>
   );
 }
 
-function Sections() {
-  return (
-    <section id="explore" className={styles.sections}>
-      <div className="container">
-        <Heading as="h2">Governance and reference</Heading>
-        <div className={styles.sectionGrid}>
-          {SECTIONS.map((item) => (
-            <Link key={item.to} className={styles.sectionCard} to={item.to}>
-              <span className={styles.kicker}>{item.kicker}</span>
-              <Heading as="h3">{item.title}</Heading>
-              <p>{item.description}</p>
-            </Link>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-// "On this page" menu for the cover page. Highlights the section being read.
 const PAGE_NAV = [
-  {id: 'about', label: 'About this guide'},
+  {id: 'about', label: 'What is Appia?'},
   {id: 'how-joining-works', label: 'How joining works'},
-  {id: 'where-are-you', label: 'Where are you?'},
-  {id: 'explore', label: 'Governance and reference'},
+  {id: 'questions', label: 'Common questions'},
   {id: 'ready', label: 'Ready to join?'},
-];
+]
 
 function PageNav() {
   const [active, setActive] = useState(PAGE_NAV[0].id);
@@ -237,7 +200,7 @@ export default function Home() {
   return (
     <Layout
       title="Governance and Membership"
-      description="How Appia is governed, what members sign and how to get started: governance, the Membership Agreement Package explained section by section, and onboarding.">
+      description="What the Appia Foundation is, why organisations join, and how to join and get started: membership, the agreement, onboarding and governance.">
       <Hero />
       <main>
         <div className={clsx('container', styles.withNav)}>
@@ -245,11 +208,10 @@ export default function Home() {
             <PageNav />
           </div>
           <div className={styles.mainCol}>
-            <About />
-            <SignedAsIs />
+            <Intro />
             <JoiningFlow />
-            <Situations />
-            <Sections />
+            <SignedAsIs />
+            <TopQuestions />
             <Ready />
           </div>
         </div>

@@ -36,7 +36,7 @@ Choosing a Working Group adds your organisation to its member list, which binds 
 
 Requests are checked against the **approved member domains**. If your email domain is not registered to a member organisation, the request cannot be approved. Personal addresses are not accepted.
 
-TO CONFIRM: link to the list of approved domains. If your domain is missing, ask your organisation's Primary Contact to get in touch with the [Appia team](https://appiafoundation.org/).
+If your request is declined because your domain is not recognised, ask your organisation's Primary Contact to get in touch with the [Appia team](https://appiafoundation.org/).
 
 ## 3. Gets access {#3-gets-access}
 
@@ -59,4 +59,4 @@ Read [Technical orientation](technical-orientation.md): what Appia delivers, whe
 
 Before your first meeting, read the [ground rules](../getting-started.md#ground-rules): confidentiality, antitrust and taking part.
 
-**Help:** the [Appia team](https://appiafoundation.org/) (TO CONFIRM contact address).
+**Help:** the [Appia team](https://appiafoundation.org/).

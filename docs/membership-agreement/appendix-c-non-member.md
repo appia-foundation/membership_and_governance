@@ -40,4 +40,4 @@ Source code is subject to the [Developer Certificate of Origin 1.1](https://deve
 
 </details>
 
-TO CONFIRM: who arranges a Non-Member Agreement, and where signed copies are kept.
+To arrange one, contact the [Appia team](https://appiafoundation.org/).

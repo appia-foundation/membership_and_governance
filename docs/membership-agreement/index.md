@@ -53,7 +53,7 @@ Legal teams often ask to update a clause or add text. **These requests cannot be
 
 Your Authorised Signatory signs by DocuSign in **three areas** (two on PDF page 2, one on page 27), then the Appia Chair countersigns and your membership takes effect. [How joining and signing work](../onboarding/joining.md) · [The three areas](what-you-sign.md#three-areas)
 
-The Appia steps usually take days; most of the elapsed time is your own **legal review** and internal approval, so start early.
+How long it takes depends mostly on your own **legal review** and internal approval, so start early.
 
 :::caution Not legal advice
 This guide explains the agreement and does not amend it. Take your own legal advice. The PDF and executed agreements prevail.
