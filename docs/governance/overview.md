@@ -17,7 +17,9 @@ Members govern Appia through the **Steering Committee**. Specification work happ
 
 <OrgChart />
 
-The **Marketing Committee** sits under the Steering Committee. The Working Group runs one **task force per Core Specification** (01 to 06) and the **Conformity Assessment** task force, and ad hoc groups report to it. Select a box for details; task force boxes open the working draft on GitHub (access for registered participants). [Working Groups, task forces and committees](working-groups.md)
+The **Marketing Committee** sits under the Steering Committee. The Working Group runs one **task force per Core Specification** (01 to 06) and the **Conformity Assessment** task force, and ad hoc groups report to it. Select a box for details; task force boxes open the working draft on GitHub. [Working Groups, task forces and committees](working-groups.md)
+
+<MembersOnlyNote />
 
 ## Steering Committee {#steering-committee}
 

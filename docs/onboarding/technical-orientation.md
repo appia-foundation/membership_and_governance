@@ -12,6 +12,8 @@ Appia builds **specifications** that translate international standards into asse
 
 ## Where the work lives
 
+<MembersOnlyNote />
+
 | Place | Purpose |
 | --- | --- |
 | [core-specifications](https://github.com/appia-foundation/core-specifications) | The six Core Specifications, one branch per specification |
