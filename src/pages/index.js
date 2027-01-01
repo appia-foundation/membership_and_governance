@@ -27,11 +27,44 @@ const TOP_FAQ = [
   {q: 'How long does joining take?', a: 'It depends mostly on your own legal review and internal approval, so start that early.', to: '/docs/onboarding/joining#have-ready'},
 ];
 
-const JOURNEY = [
-  {n: 1, hue: 32, stage: 'Before you join', title: 'Explore Appia and the agreement', text: 'What Appia is, why join, levels and the agreement', to: '/docs/discover/what-is-appia'},
-  {n: 2, hue: 172, stage: 'Joining', title: 'Start your journey: apply and sign', text: 'Apply online, then DocuSign', to: LINKS.startJourney},
-  {n: 3, hue: 214, stage: 'Onboarding', title: 'Onboard into Appia', text: 'Registration on an approved member domain', to: '/docs/onboarding/after-joining'},
+// "Your journey to membership": what the organisation does at each stage, from first look to taking part.
+const ORG_JOURNEY = [
+  {
+    stage: 'New to Appia', title: 'Discover Appia',
+    text: 'Open specifications for showing AI conforms to international standards: what Appia delivers, who it is for and why organisations join.',
+    primary: {label: 'What is Appia?', to: '/docs/discover/what-is-appia'},
+    secondary: {label: 'Why join?', to: '/docs/discover/why-join'},
+  },
+  {
+    stage: 'Before joining', title: 'Understand the agreement',
+    text: 'Every member signs the same Appia Membership Agreement, as is. Share it with your legal and IP teams and choose your level.',
+    primary: {label: 'What your organisation agrees to', to: '/docs/membership-agreement'},
+    secondary: {label: 'Download the agreement (PDF)', to: LINKS.agreementPdf, file: true},
+  },
+  {
+    stage: 'Ready to join', title: 'Start your journey',
+    text: 'Apply online, naming your signatory, primary and billing contacts. Your signatory signs by Appia DocuSign; the Appia Chair countersigns.',
+    primary: {label: 'Apply online', to: LINKS.startJourney, external: true},
+    secondary: {label: 'How joining and signing work', to: '/docs/onboarding/joining'},
+  },
+  {
+    stage: 'Once signed', title: 'Onboard your people',
+    text: 'Each person registers with a work email on an approved member domain and gets access to GitHub, Google Drive, Slack and meetings.',
+    primary: {label: 'Onboarding', to: '/docs/onboarding/after-joining'},
+    secondary: {label: 'Registration form', to: LINKS.register, external: true},
+  },
+  {
+    stage: 'Taking part', title: 'Contribute to Appia',
+    text: 'Find your task force, the repositories and the project board, and make your first contribution to a Core Specification.',
+    primary: {label: 'Technical orientation', to: '/docs/onboarding/technical-orientation'},
+    secondary: {label: 'Working Groups and task forces', to: '/docs/governance/working-groups'},
+  },
 ];
+
+function JourneyLink({item, className}) {
+  const props = item.external ? {target: '_blank', rel: 'noopener noreferrer'} : item.file ? {target: '_blank', rel: 'noopener noreferrer'} : {};
+  return <Link className={className} to={item.to} {...props}>{item.label} →</Link>;
+}
 
 function Hero() {
   return (
@@ -46,14 +79,18 @@ function Hero() {
           Appia writes open specifications that let organisations show their AI conforms to
           international standards. This guide takes your organisation from first look to active member.
         </p>
-        <div className={styles.journey}>
-          {JOURNEY.map((j) => (
-            <Link key={j.n} to={j.to} className={styles.journeyCard} style={{'--h': j.hue}}>
-              <span className={styles.journeyNum}>{j.n}</span>
-              <span className={styles.journeyStage}>{j.stage}</span>
-              <span className={styles.journeyTitle}>{j.title} →</span>
-              <span className={styles.journeyText}>{j.text}</span>
-            </Link>
+        <h2 className={styles.heroJourneyTitle}>Your journey to membership</h2>
+        <div className={styles.ojGrid}>
+          {ORG_JOURNEY.map((j, i) => (
+            <div key={j.title} className={styles.ojCard} style={{'--h': progressHue(i, ORG_JOURNEY.length)}}>
+              <p className={styles.ojStage}><span className={styles.ojNum}>{i + 1}</span>{j.stage}</p>
+              <Heading as="h3" className={styles.ojTitle}>{j.title}</Heading>
+              <p className={styles.ojText}>{j.text}</p>
+              <div className={styles.ojActions}>
+                <JourneyLink item={j.primary} className={styles.ojButton} />
+                <JourneyLink item={j.secondary} className={styles.ojLink} />
+              </div>
+            </div>
           ))}
         </div>
         <a className={styles.textButton} href="#how-joining-works">
@@ -98,22 +135,23 @@ function Intro() {
   );
 }
 
-function SignedAsIs() {
+function KeyPoints() {
   return (
-    <section className={styles.ruleWrap}>
+    <section id="key-points" className={styles.keyPoints}>
       <div className="container">
-        <div className={styles.rule}>
-          <div className={styles.ruleIcon} aria-hidden="true">§</div>
-          <div>
-            <p className={styles.ruleTitle}>One agreement, signed as is, by every member</p>
-            <p className={styles.ruleText}>
-              The Appia Membership Agreement Package is the same for every organisation. It is executed
-              without amendment: redlines are not accepted. Questions are always welcome.
-            </p>
-          </div>
-          <Link className={styles.ruleLink} to="/docs/membership-agreement#signed-as-is">
-            Why →
-          </Link>
+        <div className={styles.ojNotes}>
+          <p className={styles.ojNote}>
+            <strong>The agreement is non-negotiable.</strong> Every member signs the same documents, as is, so
+            redlines are not accepted. Your legal team can review it in full before you apply, and questions are always
+            welcome: contact the <a href="https://appiafoundation.org/" target="_blank" rel="noopener noreferrer">Appia team</a>.{' '}
+            <Link to="/docs/membership-agreement#signed-as-is">Why →</Link>
+          </p>
+          <p className={styles.ojNote}>
+            <strong>Taking part binds your organisation.</strong> When your people join the Working Group or contribute,
+            its copyright and patent terms apply to your organisation. Register with your work email on your
+            organisation's approved domain.{' '}
+            <Link to="/docs/membership-agreement/intellectual-property">IP terms →</Link>
+          </p>
         </div>
       </div>
     </section>
@@ -153,6 +191,7 @@ function TopQuestions() {
 
 const PAGE_NAV = [
   {id: 'about', label: 'What is Appia?'},
+  {id: 'key-points', label: 'Key points'},
   {id: 'how-joining-works', label: 'How joining works'},
   {id: 'questions', label: 'Common questions'},
   {id: 'ready', label: 'Ready to join?'},
@@ -209,8 +248,8 @@ export default function Home() {
           </div>
           <div className={styles.mainCol}>
             <Intro />
+            <KeyPoints />
             <JoiningFlow />
-            <SignedAsIs />
             <TopQuestions />
             <Ready />
           </div>

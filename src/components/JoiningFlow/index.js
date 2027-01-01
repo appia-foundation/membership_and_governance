@@ -132,7 +132,7 @@ export default function JoiningFlow() {
           </div>
         </div>
 
-        <div className={styles.progressBar} aria-hidden="true"><span>1 · Before you join</span><span>2 · Joining: apply and sign</span><span>3 · Onboarding</span></div>
+        <div className={styles.progressBar} aria-hidden="true"><span>2 · Before joining</span><span>3 · Ready to join: apply and sign</span><span>4 · Once signed</span></div>
         <Diagram filter={filter} onPick={setActive} />
         {active !== null && <StepPanel i={active} onClose={() => setActive(null)} onGo={setActive} />}
 
